@@ -1,0 +1,168 @@
+{
+ "entries_total": 497,
+ "papers_documented": 196,
+ "sessions_documented": 57,
+ "ao": {
+  "W1": {
+   "entries": 374,
+   "papers": 190,
+   "by_genre": {
+    "article": 132,
+    "informal email": 111,
+    "letter": 75,
+    "report": 26,
+    "review": 20,
+    "essay": 3,
+    "account": 2,
+    "short article": 2,
+    "speech": 2,
+    "nomination": 1
+   }
+  },
+  "W2": {
+   "entries": 497,
+   "papers": 196,
+   "by_genre": {
+    "article": 132,
+    "summary": 118,
+    "informal email": 111,
+    "letter": 75,
+    "report": 26,
+    "review": 20,
+    "short paragraph": 5,
+    "essay": 3,
+    "account": 2,
+    "short article": 2,
+    "speech": 2,
+    "nomination": 1
+   }
+  },
+  "W3": {
+   "entries": 492,
+   "papers": 196,
+   "by_genre": {
+    "article": 132,
+    "summary": 118,
+    "informal email": 111,
+    "letter": 75,
+    "report": 26,
+    "review": 20,
+    "essay": 3,
+    "account": 2,
+    "short article": 2,
+    "speech": 2,
+    "nomination": 1
+   }
+  },
+  "W4": {
+   "entries": 374,
+   "papers": 190,
+   "by_genre": {
+    "article": 132,
+    "informal email": 111,
+    "letter": 75,
+    "report": 26,
+    "review": 20,
+    "essay": 3,
+    "account": 2,
+    "short article": 2,
+    "speech": 2,
+    "nomination": 1
+   }
+  }
+ },
+ "genres": {
+  "article": {
+   "entries": 132,
+   "papers": 136
+  },
+  "summary": {
+   "entries": 118,
+   "papers": 120
+  },
+  "informal email": {
+   "entries": 111,
+   "papers": 111
+  },
+  "letter": {
+   "entries": 75,
+   "papers": 79
+  },
+  "report": {
+   "entries": 26,
+   "papers": 26
+  },
+  "review": {
+   "entries": 20,
+   "papers": 20
+  },
+  "short paragraph": {
+   "entries": 5,
+   "papers": 5
+  },
+  "essay": {
+   "entries": 3,
+   "papers": 3
+  },
+  "account": {
+   "entries": 2,
+   "papers": 2
+  },
+  "short article": {
+   "entries": 2,
+   "papers": 2
+  },
+  "speech": {
+   "entries": 2,
+   "papers": 2
+  },
+  "nomination": {
+   "entries": 1,
+   "papers": 1
+  }
+ },
+ "eras": {
+  "A_2002_2005": {
+   "entries": 28,
+   "papers": 11,
+   "by_genre": {
+    "letter": 13,
+    "article": 10,
+    "account": 2,
+    "short article": 2,
+    "nomination": 1
+   }
+  },
+  "B_2006_2018": {
+   "entries": 172,
+   "papers": 92,
+   "by_genre": {
+    "article": 84,
+    "letter": 62,
+    "informal email": 24,
+    "speech": 2
+   }
+  },
+  "C_2019_2023": {
+   "entries": 140,
+   "papers": 70,
+   "by_genre": {
+    "informal email": 70,
+    "article": 32,
+    "report": 22,
+    "review": 16
+   }
+  },
+  "D_2024_2026": {
+   "entries": 34,
+   "papers": 17,
+   "by_genre": {
+    "informal email": 17,
+    "article": 6,
+    "report": 4,
+    "review": 4,
+    "essay": 3
+   }
+  }
+ }
+}

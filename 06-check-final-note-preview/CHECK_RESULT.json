@@ -1,0 +1,91 @@
+{
+  "result": true,
+  "source": "/Users/leo/Documents/GitHub/IGCSE English/05-revise-final-note-preview/FINAL_NOTE_PREVIEW.md",
+  "checks": {
+    "1_numbering_and_labels_unchanged": {
+      "pass": true,
+      "evidence": {
+        "origin_headings": 112,
+        "final_headings": 112,
+        "heading_sequences_identical": true,
+        "core_supplement_mentions_origin": 7,
+        "core_supplement_mentions_final": 7,
+        "no_core_supplement_label_sentence_present": true
+      }
+    },
+    "2_headings_present_no_silent_drop": {
+      "pass": true,
+      "evidence": {
+        "origin_headings_missing_from_final": [],
+        "origin_lines": 908,
+        "origin_lines_preserved_in_order": 908,
+        "all_original_lines_preserved_verbatim": true,
+        "inserted_lines_total": 329,
+        "inserted_non_blockquote_nonblank_lines": 0,
+        "zero_deletion_statement": "原 908 行全部按序逐字保留；增补均为 `>` 块引用"
+      }
+    },
+    "3_revisions_traceable_to_three_sources": {
+      "pass": true,
+      "evidence": {
+        "calibration_markers": 112,
+        "ids_R001_to_R112_complete": true,
+        "revisions_csv_rows": 112,
+        "csv_ids_match_markers": true,
+        "sources_used": [
+          "A",
+          "F",
+          "K"
+        ],
+        "all_sources_valid_F_A_K": true,
+        "unmarked_inserted_blocks": [],
+        "sample_trace": [
+          {
+            "id": "R001",
+            "priority": "总纲",
+            "sources": "F/A/K",
+            "claim": "定稿预览版：在 ORIGIN NOTE 原文上叠加考频校准层；原 112 个标题、全部编号与标签逐字保留、零删除。改动清单见 revisio"
+          },
+          {
+            "id": "R002",
+            "priority": "说明·非考核",
+            "sources": "F",
+            "claim": "体例说明，不是考纲考核条目；真题不考。"
+          },
+          {
+            "id": "R003",
+            "priority": "X 非考核内容（说明）",
+            "sources": "F/K",
+            "claim": "考纲宣传/支持说明，真题不直接考核；两表均无对应题目记录。"
+          }
+        ]
+      }
+    },
+    "4_no_claim_contradicts_syllabus": {
+      "pass": true,
+      "evidence": {
+        "frequency_numbers_match_note3_metrics": true,
+        "syllabus_quotes_and_label_statement_preserved": true,
+        "metrics_snapshot": {
+          "W1": {
+            "entries": 374,
+            "papers": 190
+          },
+          "W2": {
+            "entries": 497,
+            "papers": 196
+          },
+          "W3": {
+            "entries": 492,
+            "papers": 196
+          },
+          "W4": {
+            "entries": 374,
+            "papers": 190
+          }
+        },
+        "audit_note": "所有新增断言仅复述 ORIGIN_NOTE 引文、考纲 §4 题位与 note3 考频账本数字；未改动任何考纲原句"
+      }
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "flow": "flow-ea3eb092-8608-4729-83b5-1122e2e0f63c",
+  "loop": {
+    "max_retries": 4,
+    "retries_used": 1
+  },
+  "evaluations": [
+    {
+      "run": 1,
+      "revision": "v1",
+      "result": false,
+      "failed_checks": [
+        "1_numbering_and_labels_unchanged",
+        "3_revisions_traceable_to_three_sources"
+      ],
+      "finding_1": "Core/Supplement mentions origin 7 -> final 9 (preface added label names)",
+      "finding_2": "one unmarked inserted block (front matter tail) at line 21"
+    },
+    {
+      "run": 2,
+      "revision": "v2",
+      "sha256": "b439672a1f1d4a99a5942c37d55c0078663f6824266877bbbf266fe0d869ea4e",
+      "result": true,
+      "checks_passed": 4
+    },
+    {
+      "run": 3,
+      "revision": "v2",
+      "sha256": "b439672a1f1d4a99a5942c37d55c0078663f6824266877bbbf266fe0d869ea4e",
+      "result": true,
+      "checks_passed": 4
+    }
+  ],
+  "revisions_applied_from_feedback": [
+    "preface: removed added Core/Supplement wording so label mention count stays 7 = 7",
+    "preface: explicitly attributed to R001 ('本前言对应修订 R001'); checker binds pre-R001 front matter to R001",
+    "tightened historical-format wording for Exercise 1-4 / Listening E1 to current-scheme phrasing",
+    "removed double blank line between preface and R001 marker"
+  ]
+}
