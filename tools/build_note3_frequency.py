@@ -65,9 +65,17 @@ def parse():
                         g = "unclassified"
             g = {"email": "informal email"}.get(g, g)
             codes = sorted(set(codes))
+            # variant tag: entries written as "variant A（主题 …）" / "variant B（主题 …）"
+            # keep it so same-session/same-code/same-title rows are distinguishable
+            vm = re.match(r"- \*\*variant ([AB])\*\*（([^）]+)）", line)
+            variant = ""
+            if vm:
+                variant = vm.group(1) + "（" + vm.group(2) + "）"
+            elif line.startswith("- **variant A/B 共享**"):
+                variant = "A/B 共享"
             # one row per documented entry; paper_codes keeps bundled variants
             recs.append(dict(session=sess, paper_codes=";".join(codes), question=q, genre=g,
-                             source="REAL_AO2_LIST.md"))
+                             variant=variant, source="REAL_AO2_LIST.md"))
     recs.extend(parse_knowledge_summaries())
     return recs
 
@@ -90,7 +98,7 @@ def parse_knowledge_summaries():
             if q and c:
                 out.append(dict(session=sess, paper_codes="0510/" + c.group(1),
                                 question="Q" + q.group(1) + " · 概括写作",
-                                genre="summary", source="KNOWLEDGE_IN_EXAM_LIST.md"))
+                                genre="summary", variant="", source="KNOWLEDGE_IN_EXAM_LIST.md"))
     return out
 
 
@@ -116,13 +124,13 @@ def main():
     OUT_CSV.parent.mkdir(parents=True, exist_ok=True)
     with OUT_CSV.open("w", newline="") as f:
         w = csv.writer(f)
-        w.writerow(["ao2", "session", "paper_codes", "question", "genre", "source", "tier_rule"])
+        w.writerow(["ao2", "session", "paper_codes", "question", "genre", "variant", "source", "tier_rule"])
         rule = {"W1": "full writing task", "W2": "full + summary + short paragraph",
                 "W3": "full + summary", "W4": "full writing task"}
         for ao, fn in tiers.items():
             for r in recs:
                 if fn(r):
-                    w.writerow([ao, r["session"], r["paper_codes"], r["question"], r["genre"], r["source"], rule[ao]])
+                    w.writerow([ao, r["session"], r["paper_codes"], r["question"], r["genre"], r["variant"], r["source"], rule[ao]])
 
     metrics = {"entries_total": len(recs), "papers_documented": len(papers(recs)),
                "sessions_documented": len({r["session"] for r in recs}), "ao": {}, "genres": {},
