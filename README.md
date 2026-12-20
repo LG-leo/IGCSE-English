@@ -22,6 +22,7 @@
 | 搞清「考纲到底考什么、怎么被真题考」 | `ORIGIN_NOTE.md`（考纲逐节笔记）、`AO2_SYLLABUS` 系列（`04-ao2-read-from-syllabus/`） |
 | 看哪类题/哪个技能最常考 | `06-frequency-in-exam/EXAM_FREQUENCY.md`（AO2 考频）、`07-frequency-of-topic-in-exam/TOPIC_FREQUENCY.md`（18 主题）、`08-cross-topic/CROSS_TOPIC_MAP.md`（跨主题组合）；交付表在 `09/10/11-*` |
 | 口语（Paper 3） | 本仓库**不做**口语训练线（需真人搭档与即时反馈）；考纲与评分标准见 `ORIGIN_NOTE.md` §4 与 `04-*` |
+| **把难度对标雅思**（IELTS BASE） | `IELTS_BASE_READING.md`（词量/题量/定位/用时，17 卷 QP 实测）、`IELTS_BASE_WRITING.md`（题面/字数/语法/用时，34 题 + ms 分档）、`IELTS_BASE_LISTENING.md`（词量/播放次数/答案形态 + **雅思分数需求**，18 套） |
 | 找真题、答案、原文 | `past_papers/`（先读 `past_papers/README.md` 与 `past_papers/INDEX.md`） |
 | 复核数据口径与已知缺口 | `AUDIT_REPORT.md`、`AUDIT_FIX_RECORD.md`、`FLOW_RUN.md`、`FLOW_RUN_NOTE4.md` |
 
@@ -40,7 +41,7 @@
 | `MODEL_ANSWERS.md` | **6 篇原创示范**（email ×2、article、review、report、essay），逐篇标注 bullet 覆盖、分档依据、可迁移句型 | 对应真实 2024–2026 题面；**非官方范文**，仅作一种可达写法 |
 | `SELF_STUDY_WORKBOOK.md` | **写作主线**：6 周 × 每周 4 次按 W 层推进的计划、45–60 分钟流程、五体裁速查、自评表、错误日志、进度表 | 与评分表、题库 W 层、示范互相引用 |
 | `READING_TRACK.md` | **阅读主线**：E1–E4 结构（30 分）、R-L1–R-L4 级别（目标分/通读 150→220 wpm/定位 45→15 秒/限时 55→38 min）、题型打法、17 卷 Set A–D 与六周计划、错误码 | 据 2024–2026 现行卷 `qp` + `ms` 结构与分值核对；级别为训练标尺（非官方等级线） |
-| `LISTENING_TRACK.md` | **听力主线**：E1–E5 结构（40 分）、L-L1–L-L4 级别（17–20 → 33–40/40；0.85×→1.1×；≈85→110 wpm 折算；分项达标表）、播放两遍规则、18 套六周、错误码 + 音频说明 | 18 份现行 `qp`/`qr`/`ms`；转写稿中位约 4,300 词/套；音频 0 个（拉取方法见 §2.3） |
+| `LISTENING_TRACK.md` | **听力主线**：E1–E5 结构（40 分）、L-L1–L-L4 级别（17–20 → 33–40/40；0.85×→1.1×；≈85→110 wpm 折算；分项达标表）、播放两遍规则、18 套六周、错误码 + 音频说明 | 18 份现行 `qp`/`qr`/`ms`；转写稿原始文本层中位约 4,275.5 词/套（净语音 3,537 词）；音频 0 个（拉取方法见 §2.3） |
 | `tools/build_writing_materials.py` | 生成评分标准与题库的脚本（含核验断言） | 可复跑；`pypdf` 读取 ms/qp |
 
 > 写作四件套补上此前缺失的三块：**分档标准**（不再只躺在 ms PDF 里）、**现行题量化的练习池（带 W1–W4 难度层）**、**写后自评—对照—重写闭环**；`READING_TRACK.md` 与 `LISTENING_TRACK.md` 把同一套「分级 → 限时 → 对 ms → 证据句/错误码 → 重做」推广到阅读与听力，三条线各有独立级别与六周计划；**口语不做**。
@@ -76,7 +77,18 @@
 - **评分标准现状**：`ms` 共 735 份以原始 PDF 存放；其中 2024–2026 的 **17 份 Paper 1 写作 ms** 的分档原文（Content / Language）已提取并核验到 `WRITING_MARK_SCHEME.md`；其他 paper 与旧格式分档仍以原 PDF 为准。
 - **已知缺口**（详见 `past_papers/README.md` §五）：不含 Specimen 卷；0511 无 2013/2014 场次（官方仅 June / November，无 March 场）；档案内文件名保持 CAIE 原始命名；`past_papers/README.md` 附录有 2024 前后题号体系对照（2024+：`qp_1x` 读写、`qp_2x` 听力、`rp_3x` 口语）。
 
-### 2.4 流程与审计留痕
+### 2.4 IELTS BASE 三专栏（本次新增：把难度摆到雅思基准旁）
+
+| 文件 | 五个维度 | 实测要点（脚本 `tools/build_ielts_base.py` → `tools/ielts_base_metrics.json`） |
+|---|---|---|
+| `IELTS_BASE_READING.md` | context length · words · Question Difficulty · 答案难找到度 · time-need | 17 卷 QP：4 篇/卷、全卷中位 **2,165 词**（2,105–2,484，14/17 卷可测）、**15 题 / 30 答案点**、**90 秒/答案点**、题干实词**逐字命中率** E1 0.72 / E2 0.41 / E4 0.47、E1 答案**中位 1 词**（80 条，16 份 ms 可解析）；对照雅思 A 类 3 篇 2,150–2,750 词 / 40 题 / 60 min |
+| `IELTS_BASE_WRITING.md` | length · words need · grammar · Question Difficulty-understand · time-need | 34 题（32 题题面可解析）：统一 **120–160 词**；题面中位 email **62** 词（3 bullet）/ formal **98** 词（17/17 带评论框）；Table B 9 分档 ↔ 雅思 GRA band；6 篇示范实测：139–158 词、**平均句长 15.0**、≥15 词长句 44–60%、从属结构 3.0 处/100 词；对照雅思 150/250 词 / 60 min |
+| `IELTS_BASE_LISTENING.md` | 题量 · 词量 · 播放次数 · 答案形态 · **雅思分数需求** | 18 套：**40 题/40 分**、转写稿中位 **3,537 词**、**每段播两遍**（REPEAT 15–16 处/套）、**40/40 全为单字母答案**（不考拼写）；等级阈值中位 A 36 / B 33 / C 30 / D 26 / E 23 / F 20 / G 17；**C（30/40）≈ 雅思听力 6.0**（本栏判断，非换算） |
+
+- **口径**：三栏一律标注「不是官方换算」；每个 band 折算都写方法与置信度，并单列「敏感性声明」（哪条假设一动，结论就翻转）。数据体检报告写在各文件 §0：3 篇正文版权抽页（`w24/13` E4、`w25/12` E1、`w25/13` E4）、2 份写作题面缺页（`w25/12`、`w25/13` 的 Q16）——**0511 同卷副本已核对，同样缺页、无法互补**；音频 0 个（语速无法定值）。
+- **复算**：`python3 tools/build_ielts_base.py` 重算 JSON（含断言）；`--check` 校验三份文档里引用的 43 个关键数字。
+
+### 2.5 流程与审计留痕
 
 - `FLOW_RUN.md`（Note 3：考纲 → 考频 → 交付表）、`FLOW_RUN_NOTE4.md`（Note 4：定稿预览，8 节点）。
 - `AUDIT_REPORT.md`（交付物审计发现）→ `AUDIT_FIX_RECORD.md`（逐项修复与复验）。
@@ -105,8 +117,9 @@
 - **阅读/听力主题次数**是现行结构等效值（卷数 × 练习位）；**口语**按考纲 58/58 场必考计，档案核对 57/58 场有口试材料（2003-june 缺）。
 - **`MODEL_ANSWERS.md` 是原创示范，非 Cambridge 官方答案**；官方只发布 mark scheme 与 examiner report，不发布范文。示范用于对照分档，不是标准答案。
 - **口语**：本仓库**不做**口语训练线；口语 25% 权重（仅 0511 计入总评；0510 为 separately endorsed）需要真人搭档/老师。
-- **阅读/听力的级别与速度**（R-L1–R-L4、L-L1–L-L4、wpm、定位秒数、限时）均为本仓库训练标尺，不是 Cambridge 官方等级线或官方评分表；听力倍速与 wpm 折算依据转写稿中位约 4,300 词 / 约 44 分钟音频内容（50 分钟含 6 分钟转涂），用原声音频时以 1.0× 为考试原速。
+- **阅读/听力的级别与速度**（R-L1–R-L4、L-L1–L-L4、wpm、定位秒数、限时）均为本仓库训练标尺，不是 Cambridge 官方等级线或官方评分表；听力倍速与 wpm 折算依据转写稿中位约 4,300 词（含标注口径 **4,275.5** 词；净语音口径 **3,537** 词，两种口径与语速冲突见 `IELTS_BASE_LISTENING.md` §0）/ 约 44 分钟音频内容（50 分钟含 6 分钟转涂），用原声音频时以 1.0× 为考试原速。
 - **写作反馈**：自评 + 重写能抓住要点遗漏、结构、明显语言错误；最终 band 仍以考官/教师判断为准。
+- **IELTS BASE 三栏**：`IELTS_BASE_*.md` 里的 band 折算全是**本仓库推断**（方法、置信度、敏感性写在文内），IGCSE 与 IELTS 无官方换算，不得用于报考/签证；词量、题量、阈值、命中率等是可复算的实测数字（含 3 篇版权抽页与 2 份缺页的缺口声明）。
 - **真题版权**：`past_papers/` 为本地个人学习档案，已写入 `.gitignore`，请勿再分发；`WRITING_MARK_SCHEME.md` 仅引用分档原文并注明版权归属。
 - **口径与版本**：考纲 2024–2026；`ORIGIN_NOTE.md` 原文不含本次流程新增的 `§3-*` 位置号，定稿预览对原文零删除；历史审计与修复记录均保留在 `AUDIT_*.md`。
 
@@ -122,6 +135,9 @@
 | `SELF_STUDY_WORKBOOK.md` | 写作主线：6 周按 W 层推进 + 每次流程 + 模板 + 进度表 |
 | `READING_TRACK.md` | 阅读主线：R-L1–R-L4 分层 + wpm/定位/限时 + 17 卷六周 |
 | `LISTENING_TRACK.md` | 听力主线：L-L1–L-L4 分层 + 倍速/语速 + 18 套六周 |
+| `IELTS_BASE_READING.md` | 阅读专栏：IELTS BASE 五维实测（17 卷 QP）+ 折算表 |
+| `IELTS_BASE_WRITING.md` | 写作专栏：IELTS BASE 五维实测（34 题 + ms 分档 + 6 篇示范句法） |
+| `IELTS_BASE_LISTENING.md` | 听力专栏：IELTS BASE 实测 + 雅思分数需求（三锚点并置） |
 | `ORIGIN_NOTE.md` / `REAL_AO2_LIST.md` / `KNOWLEDGE_IN_EXAM_LIST.md` | 考纲笔记 / 真题写作任务清单 / 2020–2026 逐卷知识映射 |
 | `FLOW_RUN.md` / `FLOW_RUN_NOTE4.md` / `AUDIT_REPORT.md` / `AUDIT_FIX_RECORD.md` | 流程与数据口径留痕 |
 | `past_papers/README.md` / `past_papers/INDEX.md` | 真题档案来源、校验、缺口与逐场统计 |
