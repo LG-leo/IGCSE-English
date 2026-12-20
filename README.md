@@ -64,9 +64,10 @@
 | 口语材料 `rp` / `tn` / 其他 | 90 / 96 / `ir`,`in`,`ci` 各 1 | 70 / 67 / `sf` 1 | — |
 | 考官报告 `er` / 等级阈值 `gt` | 53 / 50 | 21 / 26 | 74 / 76 |
 
-- **来源、字节校验、27 份「替代副本」修复清单、文件名后缀对照**：全部写在 `past_papers/README.md`；逐场统计见 `past_papers/INDEX.md`。
-- **已知缺口**（详见 `past_papers/README.md` §五）：不含 Specimen 卷；0511 无 2013/2014；**听力 MP3 未下载**（0510 共 189 个、约 6.1 GB；0511 118 个），但听力原文 `qr/ts` 已在库；需要音频时可运行可选脚本 `past_papers/tools/fetch_audio.py`（支持 `.part` 断点续传，`--dry` 预览，`--code 0510|0511` 单选）。
-- 档案内文件名保持 CAIE 原始命名；`past_papers/README.md` 附录有 2024 前后题号体系对照（2024+：`qp_1x` 读写、`qp_2x` 听力、`rp_3x` 口语）。
+- **来源、字节校验、27 份「替代副本」修复清单、文件名后缀对照**：全部写在 `past_papers/README.md`；逐场统计见 `past_papers/INDEX.md`。该文件是**档案索引与说明**（含缺口清单与文件名对照表），不是教材；练习与讲解见 §2.1 写作系统。
+- **听力材料现状**：**有听力原文 223 份**（`qr` 197 + `ts` 26；0510 占 118 份：qr 104 + ts 14；0511 105 份：qr 93 + ts 12）；**音频未下载（库内 0 个）**——0510 共 189 个 MP3（约 6.1 GB）、0511 118 个（另 2 个 `.mp3.crdownload` 残档源站跳过）。需要音频时可运行可选脚本 `past_papers/tools/fetch_audio.py`（支持 `.part` 断点续传、跳过已存在文件，`--dry` 只列待下，`--code 0510|0511` 单选）。
+- **评分标准现状**：`ms` 共 735 份以原始 PDF 存放；其中 2024–2026 的 **17 份 Paper 1 写作 ms** 的分档原文（Content / Language）已提取并核验到 `WRITING_MARK_SCHEME.md`；其他 paper 与旧格式分档仍以原 PDF 为准。
+- **已知缺口**（详见 `past_papers/README.md` §五）：不含 Specimen 卷；0511 无 2013/2014 场次（官方仅 June / November，无 March 场）；档案内文件名保持 CAIE 原始命名；`past_papers/README.md` 附录有 2024 前后题号体系对照（2024+：`qp_1x` 读写、`qp_2x` 听力、`rp_3x` 口语）。
 
 ### 2.4 流程与审计留痕
 
