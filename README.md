@@ -1,5 +1,7 @@
 # IGCSE English as a Second Language（0510 / 0511）备考仓库
 
+### [制作所有IG/AP类REPO流程文档](https://github.com/LG-leo/LG-leo/blob/main/self-study.md)
+
 一份**可执行的备考系统**：三条主线——**写作**（官方分档 + 34 题 W1–W4 分层 + 6 篇示范 + 6 周计划 + 自评/重写闭环）、**阅读**（R-L1–R-L4 分层 + wpm/定位/限时 + 17 卷六周）、**听力**（L-L1–L-L4 分层 + 倍速/语速 + 18 套六周）——外加考纲笔记、考频命题地图与本地历年真题档案（85 场、2,200 份 PDF）。**口语不做**（需真人互动）。
 
 - **科目**：Cambridge IGCSE English as a Second Language — **0510**（Speaking Endorsement）与 **0511**（Count-in Speaking）
