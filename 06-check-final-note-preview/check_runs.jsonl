@@ -1,2 +1,2 @@
-{"result": true, "checks_passed": 4, "checks_total": 4, "final_note_sha256": "b439672a1f1d4a99a5942c37d55c0078663f6824266877bbbf266fe0d869ea4e"}
-{"result": true, "checks_passed": 4, "checks_total": 4, "final_note_sha256": "b439672a1f1d4a99a5942c37d55c0078663f6824266877bbbf266fe0d869ea4e"}
+{"result": true, "checks_passed": 4, "checks_total": 4, "final_note_sha256": "0f05c76129e462f1a880ab4a6af93a30f404f7ab671e27706a8733f0b5b01928", "run_kind": "deterministic script re-run"}
+{"result": true, "checks_passed": 4, "checks_total": 4, "final_note_sha256": "0f05c76129e462f1a880ab4a6af93a30f404f7ab671e27706a8733f0b5b01928", "run_kind": "deterministic script re-run"}

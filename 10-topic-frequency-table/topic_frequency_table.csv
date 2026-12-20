@@ -1,19 +1,19 @@
 overall_rank,topic_id,syllabus_content_heading_verbatim,strand,mapped_ao,occurrences,strand_max,normalised_share,rank_in_strand,papers_carrying,papers_total,slot_or_marks
-1,§3-W3,select and organise relevant information and ideas into coherent text using appropriate linking devices,Writing,W2,497,497,100.0%,1,196,196,E5+E6 language organisation; +summary/short paragraph
-2,§3-R1,"identify and understand factual information, ideas and arguments in a range of texts",Reading,R1,920,920,100.0%,1=,230,230,E1-E4; 30/60 marks
-3,§3-R2,"identify and understand ideas, opinions and attitudes, in a range of texts and the connections between them",Reading,R2,920,920,100.0%,1=,230,230,E1-E4; 30/60 marks
-4,§3-R4,select relevant details when reading for a specific purpose,Reading,R3,920,920,100.0%,1=,230,230,E1-E4; 30/60 marks
-5,§3-L1,identify and understand factual detail and specific information in a range of spoken contexts and from a variety of sources,Listening,L1,1160,1160,100.0%,1=,232,232,E1-E5; 40/40 marks
-6,§3-L2,"identify and understand speakers' ideas, opinions, feelings and attitudes in a range of spoken contexts and from a variety of sources",Listening,L2,1160,1160,100.0%,1=,232,232,E1-E5; 40/40 marks
-7,§3-L3,"show understanding of the connections between ideas, opinions, feelings and attitudes in a range of spoken contexts and from a variety of sources",Listening,L3,1160,1160,100.0%,1=,232,232,E1-E5; 40/40 marks
-8,§3-S1,"communicate factual information, ideas and opinions with expansion",Speaking,S1,58,58,100.0%,1=,58,58,Part 1-3; Development 10/40
-9,§3-S2,produce coherent and relevant responses,Speaking,S3,58,58,100.0%,1=,58,58,Part 2-3; Development 10/40
-10,§3-S3,"engage in different types of interaction (e.g., conversation, short talk, interview)",Speaking,S3,58,58,100.0%,1=,58,58,Part 1-3
-11,§3-S4,produce responses using a range of grammatical and lexical structures,Speaking,S2,58,58,100.0%,1=,58,58,Grammar 10 + Vocabulary 10 /40
-12,§3-S5,communicate showing control of pronunciation and intonation,Speaking,S4,58,58,100.0%,1=,58,58,Pronunciation 10/40
-13,§3-W4,produce written texts with a range of grammatical and lexical structures,Writing,W3,492,497,99.0%,2,196,196,E5+E6 language range; +summary 62
-14,§3-W1,"communicate factual information, ideas and arguments clearly and with expansion",Writing,W1,374,497,75.3%,3=,190,190,E5+E6 content 6/15
-15,§3-W2,produce written texts that show control of language,Writing,W3,374,497,75.3%,3=,190,190,E5+E6 language accuracy
-16,§3-W5,"respond to a written stimulus and use appropriate register, style and format for the given purpose and audience",Writing,W4,374,497,75.3%,3=,190,190,E5 informal email + E6 formal/semi-formal
-17,§3-L4,show understanding of what is implied but not directly stated,Listening,L4,696,1160,60.0%,4,232,232,"E2,E4,E5 only; 24/40 marks"
-18,§3-R3,understand what is implied but not directly stated,Reading,R4,460,920,50.0%,4,230,230,"E2,E4 only; 15/60 marks"
+1,§3-Write-3,select and organise relevant information and ideas into coherent text using appropriate linking devices,Writing,W2,497,497,100.0%,1,196,196,E5+E6 language organisation; +summary/short paragraph
+2,§3-Read-1,"identify and understand factual information, ideas and arguments in a range of texts",Reading,R1,920,920,100.0%,1=,230,230,E1-E4; 30/60 marks
+3,§3-Read-2,"identify and understand ideas, opinions and attitudes, in a range of texts and the connections between them",Reading,R2,920,920,100.0%,1=,230,230,E1-E4; 30/60 marks
+4,§3-Read-4,select relevant details when reading for a specific purpose,Reading,R3,920,920,100.0%,1=,230,230,E1-E4; 30/60 marks
+5,§3-Listen-1,identify and understand factual detail and specific information in a range of spoken contexts and from a variety of sources,Listening,L1,1160,1160,100.0%,1=,232,232,E1-E5; 40/40 marks
+6,§3-Listen-2,"identify and understand speakers' ideas, opinions, feelings and attitudes in a range of spoken contexts and from a variety of sources",Listening,L2,1160,1160,100.0%,1=,232,232,E1-E5; 40/40 marks
+7,§3-Listen-3,"show understanding of the connections between ideas, opinions, feelings and attitudes in a range of spoken contexts and from a variety of sources",Listening,L3,1160,1160,100.0%,1=,232,232,E1-E5; 40/40 marks
+8,§3-Speak-1,"communicate factual information, ideas and opinions with expansion",Speaking,S1,58,58,100.0%,1=,58,58,Part 1-3; Development 10/40
+9,§3-Speak-2,produce coherent and relevant responses,Speaking,S3,58,58,100.0%,1=,58,58,Part 2-3; Development 10/40
+10,§3-Speak-3,"engage in different types of interaction (e.g., conversation, short talk, interview)",Speaking,S3,58,58,100.0%,1=,58,58,Part 1-3
+11,§3-Speak-4,produce responses using a range of grammatical and lexical structures,Speaking,S2,58,58,100.0%,1=,58,58,Grammar 10 + Vocabulary 10 /40
+12,§3-Speak-5,communicate showing control of pronunciation and intonation,Speaking,S4,58,58,100.0%,1=,58,58,Pronunciation 10/40
+13,§3-Write-4,produce written texts with a range of grammatical and lexical structures,Writing,W3,492,497,99.0%,2,196,196,E5+E6 language range; +summary 62
+14,§3-Write-1,"communicate factual information, ideas and arguments clearly and with expansion",Writing,W1,374,497,75.3%,3=,190,190,E5+E6 content 6/15
+15,§3-Write-2,produce written texts that show control of language,Writing,W3,374,497,75.3%,3=,190,190,E5+E6 language accuracy
+16,§3-Write-5,"respond to a written stimulus and use appropriate register, style and format for the given purpose and audience",Writing,W4,374,497,75.3%,3=,190,190,E5 informal email + E6 formal/semi-formal
+17,§3-Listen-4,show understanding of what is implied but not directly stated,Listening,L4,696,1160,60.0%,4,232,232,"E2,E4,E5 only; 24/40 marks"
+18,§3-Read-3,understand what is implied but not directly stated,Reading,R4,460,920,50.0%,4,230,230,"E2,E4 only; 15/60 marks"

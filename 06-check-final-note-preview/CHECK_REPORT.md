@@ -2,8 +2,8 @@
 
 > **步骤**：`check-complete`（Check: Final Note (preview)）
 > **被检对象**：`/Users/leo/Documents/GitHub/IGCSE English/05-revise-final-note-preview/FINAL_NOTE_PREVIEW.md`
-> **机器结果**：`result.json`（纯 JSON 布尔 `true`）｜`CHECK_RESULT.json`（四项硬检 + 证据）｜`check_runs.jsonl`（连续两次同哈希通过）
-> **检查脚本**：`tools/check_note4_preview.py`
+> **机器结果**：`result.json`（纯 JSON 布尔 `true`）｜`CHECK_RESULT.json`（四项硬检 + 证据）｜`evidence_map.csv`（112 条修订 → 引用 token → 解析结果）｜`check_runs.jsonl`（同一确定性脚本的两次重跑记录）
+> **检查脚本**：`tools/check_note4_preview.py`（2026-12-20 审计加固版）
 
 ## 结论
 
@@ -11,30 +11,46 @@
 true
 ```
 
-四项 hard checks 全部通过（4/4），连续两次评估（同一修订 sha256 `b439672a1f1d4a99a5942c37d55c0078663f6824266877bbbf266fe0d869ea4e`）均为 `true`。
+四项 hard checks 全部通过（4/4），对象 sha256 `0f05c76129e462f1a880ab4a6af93a30f404f7ab671e27706a8733f0b5b01928`。
+**说明**：`check_runs.jsonl` 中的两次 `true` 是**同一确定性脚本对同一输入的两次重跑**（`run_kind: deterministic script re-run`），用于确认结果可复现，不构成独立第二审阅者的稳定性评审。
 
 ## 四项硬检证据
 
 | # | Hard check | 结果 | 证据 |
 |---:|---|---|---|
 | 1 | syllabus numbering 与 Core / Supplement labels 相对 ORIGIN NOTE 未变 | **true** | 原标题 112 个 vs 定稿 112 个，`(level, heading)` 序列逐项相同；`Core` / `Supplement` 出现次数 7 = 7；原句「本考纲**没有** Core / Supplement 标签」及 0511「没有 `separately endorsed`」原样保留。 |
-| 2 | ORIGIN NOTE 每个标题都在；任何删除都显式标注 | **true** | 缺失标题 `[]`；原 908 行全部按序逐字保留（插入式差异，0 行改写/删除）；新增 329 行全部为 `>` 块引用（非引用插入行 0）。 |
-| 3 | 每处修订可追溯到 Frequency in exam / Real AO2 / Knowledge in Exam | **true** | 112 个 `【Rxxx · 考频校准】…｜来源：…` 标记 = R001–R112 完整；`revisions.csv` 112 行且 ID 一一对应；来源集合 = `{A, F, K}` 全部出现；未归属的插入块 0（前言区显式归属 R001）。 |
-| 4 | 无与考纲矛盾的陈述 | **true** | 考频数字与 `tools/note3_metrics.json` 一致（W1 374、W2 497、W3 492、W4 374；卷 190/196）；关键考纲引文（`Tiering has been removed…`、`120–160 words of continuous prose`、`separately endorsed` 等）逐字在文中；新增断言仅复述原笔记引文、考纲 §4 题位与 note3 考频账本。人工抽查 30 条实质插入段落（`revisions.csv` 中 extra_count>0；见 `../05-revise-final-note-preview/REVISION_TRACE.md` §2）无超出三类来源的断言。 |
+| 2 | ORIGIN NOTE 每个标题都在；任何删除都显式标注 | **true** | `difflib.SequenceMatcher(autojunk=False)`：**112 insert / 0 replace / 0 delete**；原 908 行逐字保留；新增 329 行全部为 `>` 块引用（非引用插入行 0）。 |
+| 3 | 每处修订可追溯到 F / A / K | **true** | 112 个标记 = R001–R112；`revisions.csv` 112 行 ID 一一对应；来源集合 `{A,F,K}`；未归属插入块 0（前言显式归属 R001）。新增 `evidence_map.csv`：30 条实质块的引用 token（场次 + 卷号）**29 个全部在账本或档案中存在**（unresolved 0），其余 11 条实质块及 82 条定位块为汇总数字/结构说明（标 `aggregate-metric` / `structural/syllabus`）。 |
+| 4 | 无与考纲矛盾 / 无算术错误的陈述 | **true** | 考频数字与 `tools/note3_metrics.json` 一致（W1 374、W2 497、W3 492、W4 374；卷 190/196）；**所有 `a/b = p%` 已脚本复算**：196/196=100%、24/40=60%、**374/497=75.3%**、696/1160=60%，全部通过；合计恒等式 497=374+118+5、492=374+118 成立；旧错误 `84.8%` **已不存在**；口语断言带「档案 57/58 场有材料」限定；覆盖率带「非 230 份全档」限定。关键考纲引文（`Tiering has been removed…`、`120–160 words…`、`separately endorsed`）逐字在文中。 |
 
 ## 迭代记录（bounded loop：上限 4 次重试）
 
 | 轮次 | 修订 | 检查结果 | 失败项与处理 |
 |---|---|---|---|
-| 评估 1 | v1（首版定稿预览） | **false** | ① check 1：`Core` / `Supplement` 出现次数 7 → 9，因前言新增了一句含这两个标签名的说明（虽为否定句，但改动了标签出现面）。② check 3：前言块末尾的插入块未带修订标记（1 处 unmarked block）。 |
-| 修订 2 | v2 | — | 按反馈回改：① 前言去掉新增的 Core / Supplement 字样（改为「原笔记的标签用法与 p.31 的分层声明逐字保留未改」），使计数回到 7 = 7；② 在言明前言属于 R001（「本前言对应修订 R001」），检查器把首个标记之前的 R001 前言计入 R001；③ 顺带把 Exercise 1–4 / 听力 E1 的「230/230、232/232 卷均设」改为「现行卷均设（样本按现行结构折算）」，避免与旧格式练习名冲突；④ 去掉多余空行。 |
-| 评估 2 | v2（sha256 `b439672a…`） | **true** | 4/4 通过。 |
-| 评估 3 | 同一修订（同 sha256） | **true** | 4/4 通过；与评估 2 为**同修订连续两次通过**（`check_runs.jsonl` 两行同哈希）。 |
+| 评估 1 | v1（首版定稿预览） | **false** | ① check 1：`Core` / `Supplement` 出现次数 7 → 9，前言新增了含这两个标签名的说明；② check 3：前言块末尾插入块未带修订标记。 |
+| 修订 2 | v2 | — | 去掉前言新增的 Core / Supplement 字样（计数回到 7 = 7）；前言显式归属 R001；收紧旧格式措辞、去多余空行。 |
+| 评估 2 | v2（sha256 `b439672a…`） | **true** | 原检查器 4/4 通过。 |
+| 评估 3 | v2（同 sha256，脚本重跑） | **true** | 原检查器 4/4 通过（确定性重跑，非独立评审）。 |
+| **审计修订** | **v3（2026-12-20 按 AUDIT_REPORT 整改）** | 待检 → **true** | 见下。 |
 
-- 反馈环使用 1 次重试（v1 → v2），未触及 4 次上限。
-- `check_runs.jsonl` 仅保留最终修订的两次连续通过记录；v1 的失败证据记录于本表与 `iteration_history.json`。
+### 审计整改（v3，sha256 `0f05c761…`）
+
+依据 `AUDIT_REPORT.md` 对交付物与检查器的整改：
+
+1. **数字**：`374/497 = 84.8%` → **75.3%**（R040/R041/R044 及 trace、csv、08 交付副本全链同步）。
+2. **口语口径**：全部改为「考纲 58/58 场必考；档案核对 57/58 场有口试材料（2003-june 缺）」。
+3. **覆盖率限定**：所有「100%」限定为被点名样本（196 点名卷 / 190 含完整写作题卷），并写明非 230 份全档。
+4. **样本核对**：`06 §1.1` 新增 230 = 184 对齐 + 37 未点名 + 3 提取失败 + 6 旧命名；补列 2003-nov `0510/01`；说明 2008–2009 旧命名记法。
+5. **variant**：账本 CSV 与附录增加 `variant` 列，2007-june/2007-nov `0510/01` 的 variant A/B 不再同键。
+6. **主题编号**：`§3-R/W/L/S n` 更名为 `§3-Read/Write/Listen/Speak-n`，不再与 AO 代码撞名。
+7. **跨主题口径**：L3 只计 informal email（111 条），L4 拆分「现行四体裁 181/185」与「旧格式 82/79」，并给现行 vs 全历史对照表。
+8. **检查器加固**：check 2 改 difflib opcode（仅 insert）；check 3 增 `evidence_map.csv`；check 4 复算比例与合计、断言 `84.8%` 不存在、口语/覆盖率限定存在；check_runs 标注为确定性重跑。
+9. 修订后重跑：**4/4 true**（旧检查器本会漏掉 84.8% 错误，新检查器会使其失败）。
+
+- 反馈环使用 1 次重试（v1 → v2），未触上限；v3 为审计驱动的修订，不计入原反馈环重试次数。
+- `check_runs.jsonl` 仅保留 v3 的两次确定性重跑记录；v1/v2 记录见上表与 `iteration_history.json`。
 
 ## 附：修订与定稿的一致性
 
-- `05-revise-final-note-preview/FINAL_NOTE_PREVIEW.md` 与 `08-final-note-preview/FINAL_NOTE_PREVIEW.md` sha256 相同（均为 `b439672a…`）。
-- 上游 note3 考频输入未改动：`06-frequency-in-exam/EXAM_FREQUENCY.md`（497 条账本）、`REAL_AO2_LIST.md`、`KNOWLEDGE_IN_EXAM_LIST.md`、`ORIGIN_NOTE.md`。
+- `05-revise-final-note-preview/FINAL_NOTE_PREVIEW.md` 与 `08-final-note-preview/FINAL_NOTE_PREVIEW.md` sha256 相同（`0f05c76129e462f1a880ab4a6af93a30f404f7ab671e27706a8733f0b5b01928`）。
+- 上游 note3 输入：`06-frequency-in-exam/EXAM_FREQUENCY.md` + `exam_frequency_citations.csv`（已加 variant 列并重建；497 条总数不变）、`REAL_AO2_LIST.md`、`KNOWLEDGE_IN_EXAM_LIST.md`、`ORIGIN_NOTE.md`（原文未改）。

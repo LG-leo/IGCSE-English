@@ -29,6 +29,22 @@
       "sha256": "b439672a1f1d4a99a5942c37d55c0078663f6824266877bbbf266fe0d869ea4e",
       "result": true,
       "checks_passed": 4
+    },
+    {
+      "run": 4,
+      "revision": "v3-audit-fix",
+      "sha256": "0f05c76129e462f1a880ab4a6af93a30f404f7ab671e27706a8733f0b5b01928",
+      "result": true,
+      "checks_passed": 4,
+      "note": "deterministic script re-run after audit fixes; checker hardened"
+    },
+    {
+      "run": 5,
+      "revision": "v3-audit-fix",
+      "sha256": "0f05c76129e462f1a880ab4a6af93a30f404f7ab671e27706a8733f0b5b01928",
+      "result": true,
+      "checks_passed": 4,
+      "note": "second deterministic re-run (not independent evaluation)"
     }
   ],
   "revisions_applied_from_feedback": [
@@ -36,5 +52,16 @@
     "preface: explicitly attributed to R001 ('本前言对应修订 R001'); checker binds pre-R001 front matter to R001",
     "tightened historical-format wording for Exercise 1-4 / Listening E1 to current-scheme phrasing",
     "removed double blank line between preface and R001 marker"
-  ]
+  ],
+  "audit_fixes_2026_12_20": [
+    "R040/R041/R044: 84.8% -> 75.3% (374/497), regenerated FINAL/TRACE/csv and delivery copies",
+    "speaking: 58/58 structural (syllabus) + archive 57/58 has materials (2003-june missing)",
+    "coverage 100% limited to named sample (196/190), explicitly not 230-file population",
+    "06 §1.1 reconciliation 230 = 184 aligned + 37 unlisted + 3 extraction-fail + 6 legacy-name; added 2003-nov 0510/01",
+    "ledger CSV + appendix: variant column (2007-june/2007-nov 0510/01 variant A/B)",
+    "topic IDs §3-Read/Write/Listen/Speak-n (no collision with AO codes)",
+    "cross-topic L3 = informal email only (111); L4 split current 181/185 vs legacy 82/79",
+    "check2 difflib opcodes; check3 evidence_map.csv; check4 ratio recomputation + stale 84.8% assertion; check_runs labelled deterministic re-run"
+  ],
+  "evaluation_stability_note": "两次 true 均为同一确定性脚本重跑，不等同于独立评估者复核（原报告 §3 弱点已如实披露）"
 }

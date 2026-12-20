@@ -3,7 +3,7 @@
 > **步骤**：`ao2-fixed`（AO2 fixed by real paper）
 > **输入**：`04-ao2-read-from-syllabus/AO2_SYLLABUS.md`（框架）＋ `REAL_AO2_LIST.md` ＋ `KNOWLEDGE_IN_EXAM_LIST.md`（2002-nov – 2026-may-june，0510/0511 同卷）。
 > **计数口径**：以 `REAL_AO2_LIST.md` 与 `KNOWLEDGE_IN_EXAM_LIST.md` 的**一条项目 = 一条有据可查的写作任务要求**为计数单位（REAL_AO2 441 条 + Knowledge 补入 2020–2023 的 56 条 `概括写作` = 497 条，覆盖 57 个场次、196 份被点名的试卷）；完整引用账本见 `06-frequency-in-exam/exam_frequency_citations.csv`。
-> **样本提示**：0510 档案实有 58 场、230 份读写卷 qp；清单对其中 2003-june（2 份，提取失败）、2016-june `0510/12`（缺卷）未列条目，另有多 variant 合并记一条的情况，故被点名试卷为 196 份（190 份含完整写作题，6 份仅记 summary）。
+> **样本提示**：0510 档案 58 场、230 份读写卷 qp；清单点名 196 个卷号（57 场、184 个可按文件名对齐；3 个场次 12 个卷号用旧命名记法 `11/12/21/22`，档案实为 `qp_1…qp_5`）。档案中未与账本卷号对齐的 46 份：2012–2018 多 variant/Extended 卷 37 份、提取失败 3 份（2003-june `0510/01`、`0510/02` 与 2003-nov `0510/01`）、旧命名 6 份（2008-june/nov、2009-june，对应账本 12 个旧记法卷号）；另 2016-june `0510/12` 档案缺卷。故所有「覆盖率」只相对被点名样本（196 / 190 份），不是 230 份全档；明细见 `06-frequency-in-exam/EXAM_FREQUENCY.md` §1.1。
 
 ---
 

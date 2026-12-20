@@ -18,11 +18,18 @@
       "evidence": {
         "origin_headings_missing_from_final": [],
         "origin_lines": 908,
-        "origin_lines_preserved_in_order": 908,
-        "all_original_lines_preserved_verbatim": true,
+        "diff_engine": "difflib.SequenceMatcher(autojunk=False) opcodes",
+        "opcode_counts": {
+          "equal": 113,
+          "insert": 112,
+          "replace": 0,
+          "delete": 0
+        },
+        "non_insert_opcodes": [],
+        "all_differences_are_insertions": true,
         "inserted_lines_total": 329,
         "inserted_non_blockquote_nonblank_lines": 0,
-        "zero_deletion_statement": "原 908 行全部按序逐字保留；增补均为 `>` 块引用"
+        "zero_deletion_statement": "原 908 行全部按序逐字保留；增补均为 `>` 块引用（difflib: 112 insert / 0 replace / 0 delete）"
       }
     },
     "3_revisions_traceable_to_three_sources": {
@@ -39,26 +46,11 @@
         ],
         "all_sources_valid_F_A_K": true,
         "unmarked_inserted_blocks": [],
-        "sample_trace": [
-          {
-            "id": "R001",
-            "priority": "总纲",
-            "sources": "F/A/K",
-            "claim": "定稿预览版：在 ORIGIN NOTE 原文上叠加考频校准层；原 112 个标题、全部编号与标签逐字保留、零删除。改动清单见 revisio"
-          },
-          {
-            "id": "R002",
-            "priority": "说明·非考核",
-            "sources": "F",
-            "claim": "体例说明，不是考纲考核条目；真题不考。"
-          },
-          {
-            "id": "R003",
-            "priority": "X 非考核内容（说明）",
-            "sources": "F/K",
-            "claim": "考纲宣传/支持说明，真题不直接考核；两表均无对应题目记录。"
-          }
-        ]
+        "substantive_blocks_with_extra": 30,
+        "evidence_map_rows": 112,
+        "evidence_map_file": "evidence_map.csv",
+        "citation_tokens_unresolved": [],
+        "token_resolution_basis": "token (session, 0510/xx) must exist in ledger or past_papers/0510 archive"
       }
     },
     "4_no_claim_contradicts_syllabus": {
@@ -66,6 +58,37 @@
       "evidence": {
         "frequency_numbers_match_note3_metrics": true,
         "syllabus_quotes_and_label_statement_preserved": true,
+        "ratios_recomputed": [
+          {
+            "claim": "196/196 = 100%",
+            "recomputed": 100.0,
+            "ok": true
+          },
+          {
+            "claim": "24/40 = 60%",
+            "recomputed": 60.0,
+            "ok": true
+          },
+          {
+            "claim": "374/497 = 75.3%",
+            "recomputed": 75.3,
+            "ok": true
+          },
+          {
+            "claim": "696/1160 = 60%",
+            "recomputed": 60.0,
+            "ok": true
+          }
+        ],
+        "ratios_failed": [],
+        "composition_arithmetic": {
+          "W2 = W1 + summary + short_paragraph": "497 = 374 + 118 + 5",
+          "W3 = W1 + summary": "492 = 374 + 118",
+          "ok": true
+        },
+        "stale_84_8_percent_absent": true,
+        "speaking_claim_qualified": true,
+        "coverage_claim_qualified": true,
         "metrics_snapshot": {
           "W1": {
             "entries": 374,
@@ -84,7 +107,7 @@
             "papers": 190
           }
         },
-        "audit_note": "所有新增断言仅复述 ORIGIN_NOTE 引文、考纲 §4 题位与 note3 考频账本数字；未改动任何考纲原句"
+        "audit_note": "所有新增断言仅复述 ORIGIN_NOTE 引文、考纲 §4 题位与 note3 考频账本数字；比例与合计已按 metrics 复算；未改动任何考纲原句"
       }
     }
   }

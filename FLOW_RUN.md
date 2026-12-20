@@ -25,9 +25,9 @@
 
 - **AO2 全集**：W1 `communicate information, ideas and opinions`；W2 `organise ideas into coherent text using a range of linking devices`；W3 `use a range of appropriate grammatical structures and vocabulary`；W4 `use appropriate register and style for the given purpose and audience`（p.9）。
 - **真实试卷修正**：四条全被考核（无未考核 AO2）；真题额外要求 **summary**（读后概括，118 条 / 120 卷，跨 R3+W2+W3）与 **short paragraph**（5 条），并把 W4 固定拆为 informal email（E5/Q16）与 formal article/report/review/essay（E6/Q17–Q18）两个槽位。
-- **AO2 考频**（任务条数，196 份被点名读写卷）：**W2 497 > W3 492 > W1 374 = W4 374**；四者试卷覆盖率均 100%。
-- **主题考频**：18 个 §3 主题中，归一化占比最低的是阅读 **§3-R3（隐含意义 R4，460/920 = 50%，仅 E2/E4）** 与听力 **§3-L4（696/1160 = 60%，仅 E2/E4/E5）**；写作段最高是 **§3-W3 组织衔接（497/497）**。
-- **跨主题主图**：summary（§3-R4 → §3-W3 + §3-W4）→ short paragraph（§3-R4 → §3-W3）→ informal email（§3-W5 + §3-W1 + §3-W3 + §3-W4）→ formal 扩展写作（§3-W5 + §3-W1 + §3-W3 + §3-W4 + §3-W2）。
+- **AO2 考频**（任务条数，被点名的 196 份读写卷 / 190 份含完整写作题卷）：**W2 497 > W3 492 > W1 374 = W4 374**；在**被点名样本内**覆盖率均 100%（非档案 230 份全档普查，见 06 §1.1）。
+- **主题考频**：18 个 §3 主题中，归一化占比最低的是阅读 **§3-Read-3（隐含意义 R4，460/920 = 50%，仅 E2/E4）** 与听力 **§3-Listen-4（696/1160 = 60%，仅 E2/E4/E5）**；写作段最高是 **§3-Write-3 组织衔接（497/497）**。
+- **跨主题主图**：summary（§3-Read-4 → §3-Write-3 + §3-Write-4）→ short paragraph（§3-Read-4 → §3-Write-3）→ informal email（§3-Write-5 + §3-Write-1 + §3-Write-3 + §3-Write-4）→ formal 扩展写作（§3-Write-5 + §3-Write-1 + §3-Write-3 + §3-Write-4 + §3-Write-2）。
 
 ## 3. 交付物清单（绝对路径）
 
@@ -42,8 +42,12 @@
 
 ## 4. 口径与局限（须随交付一并读）
 
-- 计数单位是**两表已记录的任务条目**，不是对 478 份 PDF 的重新 OCR；样本 = 0510 档案 58 场，196 份读写卷被点名（档案实有 230 份）。
-- 已知缺口：2003-june 两份卷提取失败、2016-june `0510/12` 缺卷（清单注 qp_12 缺失）；**2017–2019 各场的 summary 未被两表逐条列入**（约 42 卷），故 W2/W3 计数为已记录下界（118 条 summary 中 62 条来自 REAL_AO2、56 条来自 Knowledge 2020–2023）。
+- 计数单位是**两表已记录的任务条目**，不是对 478 份 PDF 的重新 OCR；样本 = 0510 档案 58 场，196 个读写卷号被点名（档案实有 230 份；230 = 184 对齐 + 37 未逐条点名 + 3 提取失败 + 6 旧命名，见 06 §1.1）。
+- 已知缺口：2003-june 两份卷与 2003-nov `0510/01` 提取失败、2016-june `0510/12` 缺卷；2008-june/nov、2009-june 为旧命名（账本记 11/12/21/22，档案 `qp_1…5`）；**2017–2019 各场的 summary 未被两表逐条列入**（约 42 卷）；，故 W2/W3 计数为已记录下界（118 条 summary 中 62 条来自 REAL_AO2、56 条来自 Knowledge 2020–2023）。
 - 阅读/听力主题的「出现次数」按现行卷练习 AO 标注 × 卷数折算，是等效值，不随旧格式逐卷精确复算；口语按每场一次计。
 - 0511 与 0510 共用同一份卷，样本不重复计数。
 - 本环境无 `flow_*` 工具，**未执行 `flow_evaluate` / `flow_rsi` 的独立评审**；各节点门槛以 `STEP.md` 自检 + 本文件汇总为准。
+
+## 5. 审计整改（2026-12-20）
+
+- 依 `AUDIT_REPORT.md` 完成全链修正，明细见 `AUDIT_FIX_RECORD.md`；§3 主题位置号统一改为 `§3-Read/Write/Listen/Speak-n`。

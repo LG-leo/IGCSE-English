@@ -2,7 +2,7 @@
 
 > **步骤**：`read-ao2`（AO2 (read from syllabus)）
 > **源文件**：`637160-2024-2026-syllabus.pdf`（Cambridge IGCSE English as a Second Language 0510, Version 3, published April 2024, 适用 2024–2026），文本层 `syllabus_whole.md`；0511 同文（`637163-2024-2026-syllabus.pdf`，见 `ORIGIN_NOTE.md` 附录 B）。
-> **口径**：AO2 = **Writing**，考纲编号 `AO2`，下辖 `W1–W4` 四条。以下每条 AO2 陈述**逐字引用考纲 p.9 原文**，并保留考纲编号；考纲 §3 / §4 自身不带小数编号，凡本笔记使用的定位号（`§3-W1…W5`、`§4-E5/E6`）均声明为「按出现顺序的位置编号」，不是考纲原有编号。
+> **口径**：AO2 = **Writing**，考纲编号 `AO2`，下辖 `W1–W4` 四条。以下每条 AO2 陈述**逐字引用考纲 p.9 原文**，并保留考纲编号；考纲 §3 / §4 自身不带小数编号，凡本笔记使用的定位号（`§3-Write-1…5`、`§4-E5/E6`）均声明为「按出现顺序的位置编号」，不是考纲原有编号。
 
 ---
 
@@ -31,11 +31,11 @@
 
 | 位置号 | §3 Writing Content 标题（逐字） | 对应 AO2 | 考纲 Examples 栏（摘要，逐字要点） |
 |---|---|---|---|
-| **§3-W1** | `communicate factual information, ideas and arguments clearly and with expansion` | W1 | purpose: informational, argumentative, discursive；everyday/familiar topics；models of clear language；planning |
-| **§3-W2** | `produce written texts that show control of language` | W3 | grammatical structures；vocabulary, punctuation and spelling；check writing for accuracy |
-| **§3-W3** | `select and organise relevant information and ideas into coherent text using appropriate linking devices` | W2 | cause/effect – therefore, because of, as a result, consequently；addition – in addition, moreover, furthermore；contrast and concession – however, in contrast, whereas, although；logical order and paragraphs |
-| **§3-W4** | `produce written texts with a range of grammatical and lexical structures` | W3 | verb forms and tenses, conditional forms, sentence structures；set phrases, phrasal verbs, collocations, idioms；avoid repetition – using synonyms |
-| **§3-W5** | `respond to a written stimulus and use appropriate register, style and format for the given purpose and audience` | W4 | purpose；audience (formal or informal)；conventions of: informal correspondence – emails; more formal correspondence – reports, essays, emails, reviews, articles; discursive/argumentative/persuasive styles |
+| **§3-Write-1** | `communicate factual information, ideas and arguments clearly and with expansion` | W1 | purpose: informational, argumentative, discursive；everyday/familiar topics；models of clear language；planning |
+| **§3-Write-2** | `produce written texts that show control of language` | W3 | grammatical structures；vocabulary, punctuation and spelling；check writing for accuracy |
+| **§3-Write-3** | `select and organise relevant information and ideas into coherent text using appropriate linking devices` | W2 | cause/effect – therefore, because of, as a result, consequently；addition – in addition, moreover, furthermore；contrast and concession – however, in contrast, whereas, although；logical order and paragraphs |
+| **§3-Write-4** | `produce written texts with a range of grammatical and lexical structures` | W3 | verb forms and tenses, conditional forms, sentence structures；set phrases, phrasal verbs, collocations, idioms；avoid repetition – using synonyms |
+| **§3-Write-5** | `respond to a written stimulus and use appropriate register, style and format for the given purpose and audience` | W4 | purpose；audience (formal or informal)；conventions of: informal correspondence – emails; more formal correspondence – reports, essays, emails, reviews, articles; discursive/argumentative/persuasive styles |
 
 §3 Writing 板块总要求（p.13 原文）：**"Learners should practise writing for different purposes and different audiences. Learners should understand the features of different text types and should be encouraged to plan, draft and check their writing."**
 
@@ -53,6 +53,6 @@
 ## 5. 门槛（Gate）自检
 
 - [x] 每条 AO2 陈述均逐字引自考纲 p.9（W1–W4 四条引文已核对 `syllabus_whole.md` 第 244–247 行）。
-- [x] 每条 AO2 均标明所依附的考纲编号与 §3 位置：W1→§3-W1；W2→§3-W3；W3→§3-W2、§3-W4；W4→§3-W5；权重/题位标为 p.10、§4 Exercise 5/6。
+- [x] 每条 AO2 均标明所依附的考纲编号与 §3 位置：W1→§3-Write-1；W2→§3-Write-3；W3→§3-Write-2、§3-Write-4；W4→§3-Write-5；权重/题位标为 p.10、§4 Exercise 5/6。
 - [x] AO2 全集覆盖：W1、W2、W3、W4 = 4/4；另附 AO 全局表以避免把 AO2 误读为「第二条 AO」。
 - [x] 考纲本身无 Core/Supplement 分层、§3 无小数编号——已声明位置号为笔记所加，不伪造考纲编号。

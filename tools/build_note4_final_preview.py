@@ -88,8 +88,8 @@ def classify(level, text, chapter, sub, appendix, in_p3, in_p2):
         if t == "Assessment objectives":
             return spec("P1 高频·框架", "F/A/K",
                         "AO1–AO4 共 16 条；真正被真题写作题高频反复要求的是 AO2 的 W1–W4，其中 W2、W3 因 summary 题而条数最高。",
-                        ["**AO2 考频置顶（F）**：W1–W4 在 196 份被点名读写卷中覆盖率均为 100%；任务条数 **W2 497 > W3 492 > W1 374 = W4 374**。W2/W3 多出的 123 条来自 summary（118）与 short paragraph（5），二者只计 W2/W3。",
-                         "**AO1/AO3 口径（F）**：阅读 R1–R3 各 30/60 分、R4 15/60 分；听力 L1–L3 各 40/40 分、L4 24/40 分。**AO4（F）**：58/58 场次考，但 0510 为 separately endorsed（0% 总评）。"])
+                        ["**AO2 考频置顶（F）**：W1–W4 在被点名样本内覆盖率均为 100%（196 份点名卷 / 190 份含完整写作题卷；非 230 份全档）；任务条数 **W2 497 > W3 492 > W1 374 = W4 374**。W2/W3 多出的 123 条来自 summary（118）与 short paragraph（5），二者只计 W2/W3。",
+                         "**AO1/AO3 口径（F）**：阅读 R1–R3 各 30/60 分、R4 15/60 分；听力 L1–L3 各 40/40 分、L4 24/40 分。**AO4（F）**：考纲 58/58 场必考（档案核对 57/58 场存有口试材料，2003-june 缺），但 0510 为 separately endorsed（0% 总评）。"])
         if t == "AO1 Reading":
             return spec("P1 高频", "F",
                         "阅读四条中 R1/R2/R3 覆盖 E1–E4（30/60 marks），R4 仅在 E2/E4（15/60）——R4 属控制投入但不缺席。")
@@ -104,7 +104,7 @@ def classify(level, text, chapter, sub, appendix, in_p3, in_p2):
                         "R4：仅 E2、E4 两个练习考；460/920（50%），15/60 marks；为 18 个 §3 主题中归一化占比最低（唯一最低，50%）。")
         if t == "AO2 Writing":
             return spec("P1 最高频", "F/A/K",
-                        "考纲 AO2 = Writing；W1–W4 全部被考（覆盖率 196/196 = 100%），且高频差异只在题型位：W2 497 > W3 492 > W1 374 = W4 374。",
+                        "考纲 AO2 = Writing；W1–W4 全部被考（被点名样本内覆盖率 196/196 = 100%），且高频差异只在题型位：W2 497 > W3 492 > W1 374 = W4 374。",
                         ["**真题措辞层（A/K）**：完整写作题固定两种指令槽——Exercise 5/Q16 为 `Write an email to a friend… In your email, you should: • … • … • …`（informal, content 6 + language 9）；Exercise 6/Q17–Q18 为 `Write an article / report / review / essay …, giving your views`（formal/semi-formal, content 6 + language 9）。summary 题（118 条，2002–2023）为 `Write a summary…`，只计 W2+W3（另加 AO1 R3）。"])
         if t.startswith("W1 "):
             return spec("P1 高频", "F/A/K",
@@ -115,7 +115,7 @@ def classify(level, text, chapter, sub, appendix, in_p3, in_p2):
             return spec("P1 最高频", "F/A/K",
                         "W2 是任务条数第一的 AO2（497 条 / 196 卷，2.54 条/卷）；来自完整写作题 374 + summary 118 + short paragraph 5。",
                         ["**真题实际措辞（A/K）**：分点作答必须连成连贯文本——`In your email, you should: …` 之间用连接手段；summary 题要求把选出的要点「组织成连贯文本」（K 逐条标注 R3 + W2 + W3）。评分并入 `language (range, accuracy and organisation)` 的 organisation。考例：2024-may-june `0510/11 Q17`（review）；2023-oct-nov `0510/11 Q13`（summary，R3+W2+W3）。",
-                         "**复习优先级（F）**：W2 排 AO2 第 1；summary（历史）与 email/正式文本（现行）都要练分段与连接词（考纲 §3-W3 Examples：因果/递进/对比与让步三组）。"])
+                         "**复习优先级（F）**：W2 排 AO2 第 1；summary（历史）与 email/正式文本（现行）都要练分段与连接词（考纲 §3-Write-3 Examples：因果/递进/对比与让步三组）。"])
         if t.startswith("W3 "):
             return spec("P1 高频", "F/A/K",
                         "W3 为 AO2 条数第二（492 条 / 196 卷，2.51 条/卷）；完整写作题 374 + summary 118。",
@@ -124,7 +124,7 @@ def classify(level, text, chapter, sub, appendix, in_p3, in_p2):
         if t.startswith("W4 "):
             return spec("P1 高频", "F/A/K",
                         "W4 与 W1 同频（374 条 / 190 卷，1.97 条/卷），每份含完整写作题的现行卷 1:1 考两类语域各一次。",
-                        ["**真题把语域固定成两个槽位（A/F）**：① Exercise 5/Q16 = **informal email**（给朋友/亲戚；全样本 111 条 / 111 卷，2024–2026 为 17 条 / 17 卷）；② Exercise 6/Q17–Q18 = **formal / semi-formal**（article/report/review/essay；全样本正式类 263 条 / 190 卷，现行 17 条 / 17 卷：article 6、report 4、review 4、essay 3）。同卷对照：2024-may-june `0510/11 Q16`（email）vs `Q17`（review）。",
+                        ["**真题把语域固定成两个槽位（A/F）**：① Exercise 5/Q16 = **informal email**（给朋友/亲戚；全样本 111 条 / 111 卷，2024–2026 为 17 条 / 17 卷）；② Exercise 6/Q17–Q18 = **formal / semi-formal**（article/report/review/essay；全样本正式/半正式类（含旧格式）263 条 / 190 卷，其中现行四体裁 181 条 / 185 卷；现行 2024–2026 为 17 条 / 17 卷：article 6、report 4、review 4、essay 3）。同卷对照：2024-may-june `0510/11 Q16`（email）vs `Q17`（review）。",
                          "**历史体裁（A）**：旧卷还考 letter 75、speech 2、account 2、short article 2、nomination 1（合计 82 条），现行 2024–2026 已不出现。"])
         if t == "AO3 Listening":
             return spec("P1 高频", "F",
@@ -140,10 +140,10 @@ def classify(level, text, chapter, sub, appendix, in_p3, in_p2):
                         "L4：仅 E2、E4、E5 三练习考；696/1160（60.0%），24/40 marks；主题总排名第 17/18。")
         if t == "AO4 Speaking":
             return spec("S 单独认证（考）", "F",
-                        "每场必考（58/58 场次，40 分 = 4 维度×10）；0510 下 separately endorsed，不计总评；0511 下计 25%。")
+                        "考纲每场必考（58/58 场；档案 57/58 场有口试材料，2003-june 缺），40 分 = 4 维度×10；0510 下 separately endorsed，不计总评；0511 下计 25%。")
         if re.match(r"^S\d ", t):
             return spec("S 单独认证（考）", "F/K",
-                        "口语 5 个内容点均在每场 Part 1–3 覆盖（58/58 = 100%）；Speaking 单独认证，不计入 0510 总评。")
+                        "考纲要求口语 5 个内容点在每场 Part 1–3 覆盖（58/58 场；档案 57/58 场有材料，2003-june 缺）；Speaking 单独认证，不计入 0510 总评。")
         if t == "Weighting for assessment objectives":
             return spec("B 框架依据", "F",
                         "权重 35/35/30 + separately endorsed（AO4），但考频≠权重：AO2 内部任务条数 W2 497 > W3 492 > W1 374 = W4 374。",
@@ -155,44 +155,44 @@ def classify(level, text, chapter, sub, appendix, in_p3, in_p2):
         if t == "Reading":
             return spec("P1 高频", "F",
                         "阅读主题四条的现行试卷出现次数：R1=R2=R3 920/920（100%，E1–E4），R4 460/920（50%，仅 E2/E4）。",
-                        ["**考频置顶（F）**：§3 四技能 18 主题中，阅读 R1/R2/R4 并列第 1 档（100%），§3-R3（understand what is implied → R4）为全表最低（50%，排名 18/18）。阅读题位共 4 练习、30/60 分；E2/E4 同时承担 R4。"])
+                        ["**考频置顶（F）**：§3 四技能 18 主题中，阅读 R1/R2/R4 并列第 1 档（100%），§3-Read-3（understand what is implied → R4）为全表最低（50%，排名 18/18）。阅读题位共 4 练习、30/60 分；E2/E4 同时承担 R4。"])
         if t.startswith("identify and understand factual information"):
-            return spec("P1 高频", "F/K", "映射 R1（§3-R1）：E1–E4 全考；920 次（230 卷×4 练习），30/60 marks。")
+            return spec("P1 高频", "F/K", "映射 R1（§3-Read-1）：E1–E4 全考；920 次（230 卷×4 练习），30/60 marks。")
         if t.startswith("identify and understand ideas, opinions and attitudes"):
-            return spec("P1 高频", "F/K", "映射 R2（§3-R2）：E1–E4 全考；920 次，30/60 marks。")
+            return spec("P1 高频", "F/K", "映射 R2（§3-Read-2）：E1–E4 全考；920 次，30/60 marks。")
         if t.startswith("understand what is implied"):
             return spec("P3 低频·控制投入", "F/K",
-                        "映射 R4（§3-R3）：仅 E2、E4 考；460 次（50%，全 18 主题最低，第 18 名），15/60 marks。",
+                        "映射 R4（§3-Read-3）：仅 E2、E4 考；460 次（50%，全 18 主题最低，第 18 名），15/60 marks。",
                         ["**定稿校准**：不是不考——每份读写卷的 E2 与 E4 必含 R4；只是题位少（2/4 练习），复习投入应低于 R1/R2/R3，但必须保留推断词义/作者态度/文本目的的专项练习。"])
         if t.startswith("select relevant details"):
             return spec("P1 高频", "F/A/K",
-                        "映射 R3（§3-R4）：阅读 E1–E4 全考；920 次（100%），30/60 marks。",
-                        ["**跨主题高频桥（A/K）**：§3-R4 还通过写作联合题出现 123 次——summary 118 条（R3+W2+W3）＋ short paragraph 5 条（R3+W2）。这是阅读唯一直接跨到 AO2 的高频接口，对应 §3-W3 与 §3-W4。",
+                        "映射 R3（§3-Read-4）：阅读 E1–E4 全考；920 次（100%），30/60 marks。",
+                        ["**跨主题高频桥（A/K）**：§3-Read-4 还通过写作联合题出现 123 次——summary 118 条（R3+W2+W3）＋ short paragraph 5 条（R3+W2）。这是阅读唯一直接跨到 AO2 的高频接口，对应 §3-Write-3 与 §3-Write-4。",
                          "**考例（K）**：2023-oct-nov `0510/11 Q13`（概括去音乐节的建议，R3+W2+W3）；2020-may-june `0510/11 Q12`（概括 Arctic World Archive 为何安全）。"])
         if t == "Writing":
             return spec("P1 最高频", "F/A/K",
-                        "写作五条 Content 主题按考频排序：**§3-W3（497）> §3-W4（492）> §3-W1（374）= §3-W2（374）= §3-W5（374）**。",
+                        "写作五条 Content 主题按考频排序：**§3-Write-3（497）> §3-Write-4（492）> §3-Write-1（374）= §3-Write-2（374）= §3-Write-5（374）**。",
                         ["**现行卷真实结构（A）**：每卷两道写作题——Exercise 5 非正式 email（Q16）+ Exercise 6 formal/semi-formal article/report/review/essay（Q17，个别 variant Q18）；每道 15 分 = content 6 + language 9，120–160 词。2024–2026 共 34 条 / 17 卷。",
-                         "**历史联合题（A/K）**：summary 118 条（2002–2023，2024 起取消）与 short paragraph 5 条（2002–2005）只计 §3-W3/§3-W4（或仅 §3-W3），是 W2/W3 条数高于 W1/W4 的原因。"])
+                         "**历史联合题（A/K）**：summary 118 条（2002–2023，2024 起取消）与 short paragraph 5 条（2002–2005）只计 §3-Write-3/§3-Write-4（或仅 §3-Write-3），是 W2/W3 条数高于 W1/W4 的原因。"])
         if t.startswith("communicate factual information, ideas and arguments"):
             return spec("P1 高频", "F/A/K",
-                        "映射 §3-W1 → W1：374 条 / 190 卷（每份完整写作题）；占比 374/497 = 84.8%（段内第 3 档）。",
+                        "映射 §3-Write-1 → W1：374 条 / 190 卷（每份完整写作题）；占比 374/497 = 75.3%（段内第 3 档）。",
                         ["**用真题措辞重述**：把题目 3 个 bullet（或 AND 两任务）逐条展开成段，即 content（task fulfilment and development of ideas）6 分的来源；不是自由发挥——偏离 bullet 即 task fulfilment 失分。考例：2024-may-june `0510/11 Q16`。summary 不考 W1。"])
         if t.startswith("produce written texts that show control of language"):
             return spec("P1 高频", "F/A/K",
-                        "映射 §3-W2 → W3（accuracy 侧）：374 条 / 190 卷，占 84.8%。",
+                        "映射 §3-Write-2 → W3（accuracy 侧）：374 条 / 190 卷，占 75.3%。",
                         ["**真题措辞（A）**：评分 language 9 分中的 accuracy（拼写、标点、时态一致、词形）；短小失分而非内容。考例：2024-may-june `0510/11 Q17`；旧卷 2010-nov `0510/11 Exercise 6`（5+5 制）。"])
         if t.startswith("select and organise relevant information"):
             return spec("P1 最高频", "F/A/K",
-                        "映射 §3-W3 → W2（organisation 侧）：**497 条 / 196 卷，全段第 1**（374 完整写作题 + 118 summary + 5 short paragraph）。",
-                        ["**真题措辞（A/K）**：`In your email, you should…` 分点需成连贯文本；summary `Write a summary…` 要求选点后按因果/递进/对比组织（考纲 §3-W3 Examples 三组连接词）。考例：2023-oct-nov `0510/11 Q13`（summary）；2024-may-june `0510/11 Q17`（review）。"])
+                        "映射 §3-Write-3 → W2（organisation 侧）：**497 条 / 196 卷，全段第 1**（374 完整写作题 + 118 summary + 5 short paragraph）。",
+                        ["**真题措辞（A/K）**：`In your email, you should…` 分点需成连贯文本；summary `Write a summary…` 要求选点后按因果/递进/对比组织（考纲 §3-Write-3 Examples 三组连接词）。考例：2023-oct-nov `0510/11 Q13`（summary）；2024-may-june `0510/11 Q17`（review）。"])
         if t.startswith("produce written texts with a range"):
             return spec("P1 高频", "F/A/K",
-                        "映射 §3-W4 → W3（range 侧）：**492 条 / 196 卷，全段第 2**（374 完整写作题 + 118 summary，改写要点同时考词汇与句式多样性）。",
+                        "映射 §3-Write-4 → W3（range 侧）：**492 条 / 196 卷，全段第 2**（374 完整写作题 + 118 summary，改写要点同时考词汇与句式多样性）。",
                         ["**真题落点（A/K）**：language 9 分中的 range——条件句、不同时态、复杂句、搭配与同义替换；summary 用「自己的话」即直接考 lexical/grammatical range（K 标 W3）。考例：2024-may-june `0510/11 Q17`；2023-oct-nov `0510/11 Q13`。"])
         if t.startswith("respond to a written stimulus"):
             return spec("P1 高频", "F/A/K",
-                        "映射 §3-W5 → W4：374 条 / 190 卷（84.8%，段内第 3 档）；每卷两个相反语域槽位各 1 题。",
+                        "映射 §3-Write-5 → W4：374 条 / 190 卷（75.3%，段内第 3 档）；每卷两个相反语域槽位各 1 题。",
                         ["**真题体裁分布（A/F，全样本 497 条）**：article 132、summary 118、informal email（含旧 email）111、letter 75、report 26、review 20、short paragraph 5、essay 3、speech/account/short article 各 2、nomination 1。**现行 2024–2026（34 条/17 卷）**：email 17；article 6；report 4；review 4；essay 3。letter/speech/account/short article/nomination 为旧格式历史体裁，现行不再出现。",
                          "**同卷语域对照（A）**：2024-may-june `0510/11 Q16`（informal email，写给朋友）vs `Q17`（review，发给校刊/网站，formal）；2026-may-june `0510/12 Q17`（essay：数学是否必修）vs `0510/13 Q17`（article：社交媒体利弊）。"])
         if t == "Listening":
@@ -210,18 +210,18 @@ def classify(level, text, chapter, sub, appendix, in_p3, in_p2):
                         ["**定稿校准**：E2（2 题×5 段）、E4（6 段匹配）、E5（访谈 8 题）承载 L4；E1、E3 明确只标 L1–L3。复习优先 L1–L3 的细节/观点，L4 用推断专项保底。"])
         if t == "Speaking":
             return spec("S 单独认证（考）", "F/K",
-                        "口语五条主题在每场 Part 1–3 均覆盖；58/58 场次（100%），40 分（Grammar / Vocabulary / Development / Pronunciation 各 10）；0510 下 separately endorsed，不计总评。",
-                        ["**频率说明（F）**：口语每场必考但单独认证，不进入 0510 的 70%+30% 总评；0511 才按 Paper 3 25% 计入。本流程 06/07 的考频表把口语列为 58/58 场、不做卷面题位统计。"])
+                        "口语五条主题考纲要求在每场 Part 1–3 覆盖（58/58 场；档案 57/58 场有材料，2003-june 缺），40 分（Grammar / Vocabulary / Development / Pronunciation 各 10）；0510 下 separately endorsed，不计总评。",
+                        ["**频率说明（F）**：口语每场必考但单独认证，不进入 0510 的 70%+30% 总评；0511 才按 Paper 3 25% 计入。本流程 06/07 的考频表把口语列为考纲口径 58/58 场（档案 57/58 场有材料），不做卷面题位统计。"])
         if t.startswith("communicate factual information, ideas and opinions with expansion"):
-            return spec("S 单独认证（考）", "F/K", "映射 S1：Part 1–3 全程；58/58 场（100%）；Development 10 分维度。")
+            return spec("S 单独认证（考）", "F/K", "映射 S1：Part 1–3 全程；58/58 场（考纲；档案 57/58 场有材料）；Development 10 分维度。")
         if t.startswith("produce coherent and relevant responses"):
-            return spec("S 单独认证（考）", "F/K", "映射 S3：Part 2–3；58/58 场；Development 10 分。")
+            return spec("S 单独认证（考）", "F/K", "映射 S3：Part 2–3；58/58 场（考纲；档案 57/58 场有材料）；Development 10 分。")
         if t.startswith("engage in different types of interaction"):
-            return spec("S 单独认证（考）", "F/K", "映射 S3：Part 1 Interview、Part 2 Short talk、Part 3 Discussion；58/58 场。")
+            return spec("S 单独认证（考）", "F/K", "映射 S3：Part 1 Interview、Part 2 Short talk、Part 3 Discussion；58/58 场（考纲；档案 57/58 场有材料）。")
         if t.startswith("produce responses using a range of grammatical"):
-            return spec("S 单独认证（考）", "F/K", "映射 S2：Grammar 10 + Vocabulary 10；58/58 场。")
+            return spec("S 单独认证（考）", "F/K", "映射 S2：Grammar 10 + Vocabulary 10；58/58 场（考纲；档案 57/58 场有材料）。")
         if t.startswith("communicate showing control of pronunciation"):
-            return spec("S 单独认证（考）", "F/K", "映射 S4：Pronunciation 10 分；58/58 场。")
+            return spec("S 单独认证（考）", "F/K", "映射 S4：Pronunciation 10 分；58/58 场（考纲；档案 57/58 场有材料）。")
         if t == "Glossary of text types":
             return spec("P2 常考（输入体裁）", "F/A/K",
                         "术语表是体裁定义，不是独立考点；现行写作只产出 5 种，其余仅作阅读/听力输入或已退出。",
@@ -290,10 +290,10 @@ def classify(level, text, chapter, sub, appendix, in_p3, in_p2):
             return spec("P1 高频", "F/K", "听力 E5：8 分、两人访谈 8 题三选一；AO L1–L4——**L4 承载位之一**。")
         if t == "Paper 3 – Speaking":
             return spec("S 单独认证（考）", "F/K",
-                        "40 分、约 10–15 分钟、录音、校内评卷 + 外部审核；58/58 场次（100%）但 0510 为 separately endorsed（不计总评）。",
+                        "40 分、约 10–15 分钟、录音、校内评卷 + 外部审核；考纲 58/58 场必考（档案 57/58 场有材料，2003-june 缺）但 0510 为 separately endorsed（不计总评）。",
                         ["**考频口径（F）**：口语不计入 0510 的 70% + 30%；0511 中占 Paper 3 25% 总权重。Part 1–3 计分（Introduction / Warm-up 明确 not assessed）。"])
         if t == "Description of the Speaking test":
-            return spec("S 单独认证（考）", "F/K", "口试五段流程；只有 Part 1 Interview / Part 2 Short talk / Part 3 Discussion 三段 assessed；58/58 场次。")
+            return spec("S 单独认证（考）", "F/K", "口试五段流程；只有 Part 1 Interview / Part 2 Short talk / Part 3 Discussion 三段 assessed；58/58 场（考纲；档案 57/58 场有材料）。")
         if t in ("Administration of the Speaking test", "Using the samples database",
                  "Recording and submitting candidates' marks and work", "Internal moderation", "External moderation"):
             return spec("X 非考核内容（考务）", "F", "口试考务/审核流程，非题目，不出现在试卷；不影响考频。")
@@ -384,16 +384,16 @@ def main():
         ">",
         "> | 层面 | 考频顺序（数字 = 已记录任务条数 / 出现次数） | 结论 |",
         "> |---|---|---|",
-        "> | AO2 写作 | **W2 497 > W3 492 > W1 374 = W4 374**（196 份被点名卷覆盖率 100%） | 四条全考；W2/W3 高出的 123 条来自 summary 118 + short paragraph 5 |",
+        "> | AO2 写作 | **W2 497 > W3 492 > W1 374 = W4 374**（被点名样本内覆盖率 100%；196 点名卷 / 190 含完整写作题卷） | 四条全考；W2/W3 高出的 123 条来自 summary 118 + short paragraph 5 |",
         "> | 写作体裁 | article 132 · summary 118 · informal email 111 · letter 75 · report 26 · review 20 · short paragraph 5 · essay 3 · 其余历史体裁 7 | **现行 2024–2026（34 条/17 卷）**：email 17；article 6；report 4；review 4；essay 3（letter/speech/account/nomination/short article 已不考） |",
-        "> | 阅读 | R1 = R2 = R3 920 > R4 460（练习位，230 卷） | R1–R3 占 30/60 分；**R4 仅 E2/E4，15/60 分**（§3-R3 为 18 主题最低，50%） |",
+        "> | 阅读 | R1 = R2 = R3 920 > R4 460（练习位，230 卷） | R1–R3 占 30/60 分；**R4 仅 E2/E4，15/60 分**（§3-Read-3 为 18 主题最低，50%） |",
         "> | 听力 | L1 = L2 = L3 1160 > L4 696（练习位，232 卷） | L1–L3 占 40/40 分；**L4 仅 E2/E4/E5，24/40 分**（60%） |",
-        "> | 口语 | 58/58 场（100%） | 40 分；0510 **separately endorsed**（0% 总评），0511 计 25% |",
-        "> | 跨主题主链 | summary（§3-R4 → §3-W3＋§3-W4，118 条）→ short paragraph（5 条）→ informal email（§3-W5＋§3-W1＋§3-W3）→ 正式扩展写作（加 §3-W2，263 条/190 卷） | 顺序按所依托 AO2 考频：W2 497 → W3 492 |",
+        "> | 口语 | 考纲 58/58 场（档案 57/58 场有材料） | 40 分；0510 **separately endorsed**（0% 总评），0511 计 25% |",
+        "> | 跨主题主链 | summary（§3-Read-4 → §3-Write-3＋§3-Write-4，118 条）→ short paragraph（5 条）→ informal email（§3-Write-5＋§3-Write-1＋§3-Write-3）→ 正式扩展写作（加 §3-Write-2；全历史含旧格式 263 条/190 卷，现行四体裁 17 条/17 卷） | 顺序按所依托 AO2 考频：W2 497 → W3 492 |",
         ">",
         "> **三类标记图例**：`P1 高频 / 最高频·必练`、`P2 常考`、`P3 低频·控制投入`、`S 单独认证（考）`、`X 非考核内容（说明/考务）`、`B 框架依据 / 0511 对照`。",
         ">",
-        "> **口径声明（本前言对应修订 R001）**：考纲 §3 的 Content 行**没有小数编号**，`§3-R1…R4 / §3-W1…W5 / §3-L1…L4 / §3-S1…S5` 是本流程按出现顺序添加的位置号（非考纲原有编号）；原笔记的标签用法与 p.31 的分层声明逐字保留未改。",
+        "> **口径声明（本前言对应修订 R001）**：考纲 §3 的 Content 行**没有小数编号**，`§3-Read-1…4 / §3-Write-1…5 / §3-Listen-1…4 / §3-Speak-1…5` 是本流程按出现顺序添加的位置号（非考纲原有编号）；原笔记的标签用法与 p.31 的分层声明逐字保留未改。",
         "",
     ]
     out = [out[0]] + fr + out[2:]  # replace the single blank after H1 with the front matter
@@ -438,7 +438,7 @@ def main():
         "P1 高频·框架": "AO 框架（AO2 置顶导读）",
         "P2 常考（输入体裁）": "输入体裁术语（非独立考点）",
         "P3 低频·控制投入": "低频，控制投入但不可放弃（R4 / L4 及对应 §3 主题）",
-        "S 单独认证（考）": "口语：58/58 场次但 0510 单独认证不计总评",
+        "S 单独认证（考）": "口语：考纲 58/58 场必考（档案 57/58 场有材料），但 0510 单独认证不计总评",
         "X 非考核内容（说明）": "非考核说明（§1、§2 aims/overview、附录 CEFR）",
         "X 非考核内容（说明/考务）": "§5 行政/考务说明，真题不考",
         "X 非考核内容（考务）": "口试考务流程，非题目",

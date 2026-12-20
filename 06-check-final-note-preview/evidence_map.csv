@@ -1,0 +1,113 @@
+rev_id,priority,sources,substantive,citation_tokens,unresolved_tokens,evidence_kind
+R001,总纲,F/A/K,N,,,aggregate-metric
+R002,说明·非考核,F,N,,,aggregate-metric
+R003,X 非考核内容（说明）,F/K,N,,,aggregate-metric
+R004,X 非考核内容（说明）,F/K,N,,,aggregate-metric
+R005,X 非考核内容（说明）,F/K,N,,,aggregate-metric
+R006,X 非考核内容（说明）,F/K,N,,,aggregate-metric
+R007,B 框架依据,F,N,,,aggregate-metric
+R008,X 非考核内容（说明）,F,N,,,aggregate-metric
+R009,X 非考核内容（说明）,F,N,,,aggregate-metric
+R010,B 框架依据,F,Y,,,aggregate-metric
+R011,P1 高频·框架,F/A/K,Y,,,aggregate-metric
+R012,P1 高频,F,N,,,aggregate-metric
+R013,P1 高频,F/K,N,,,aggregate-metric
+R014,P1 高频,F/K,N,,,aggregate-metric
+R015,P1 高频,F/K,N,,,aggregate-metric
+R016,P3 低频·控制投入,F/K,N,,,aggregate-metric
+R017,P1 最高频,F/A/K,Y,,,aggregate-metric
+R018,P1 高频,F/A/K,Y,2024-may-june 0510/11,,exam-token
+R019,P1 最高频,F/A/K,Y,2024-may-june 0510/11; 2023-oct-nov 0510/11,,exam-token
+R020,P1 高频,F/A/K,Y,2024-may-june 0510/11; 2010-nov 0510/11,,exam-token
+R021,P1 高频,F/A/K,Y,2024-may-june 0510/11,,exam-token
+R022,P1 高频,F,N,,,aggregate-metric
+R023,P1 高频,F/K,N,,,aggregate-metric
+R024,P1 高频,F/K,N,,,aggregate-metric
+R025,P1 高频,F/K,N,,,aggregate-metric
+R026,P3 低频·控制投入,F/K,N,,,aggregate-metric
+R027,S 单独认证（考）,F,N,,,aggregate-metric
+R028,S 单独认证（考）,F/K,N,,,aggregate-metric
+R029,S 单独认证（考）,F/K,N,,,aggregate-metric
+R030,S 单独认证（考）,F/K,N,,,aggregate-metric
+R031,S 单独认证（考）,F/K,N,,,aggregate-metric
+R032,B 框架依据,F,Y,,,aggregate-metric
+R033,B 框架,F,N,,,aggregate-metric
+R034,P1 高频,F,Y,,,aggregate-metric
+R035,P1 高频,F/K,N,,,aggregate-metric
+R036,P1 高频,F/K,N,,,aggregate-metric
+R037,P3 低频·控制投入,F/K,Y,,,aggregate-metric
+R038,P1 高频,F/A/K,Y,2023-oct-nov 0510/11; 2020-may-june 0510/11,,exam-token
+R039,P1 最高频,F/A/K,Y,,,aggregate-metric
+R040,P1 高频,F/A/K,Y,2024-may-june 0510/11,,exam-token
+R041,P1 高频,F/A/K,Y,2024-may-june 0510/11; 2010-nov 0510/11,,exam-token
+R042,P1 最高频,F/A/K,Y,2023-oct-nov 0510/11; 2024-may-june 0510/11,,exam-token
+R043,P1 高频,F/A/K,Y,2024-may-june 0510/11; 2023-oct-nov 0510/11,,exam-token
+R044,P1 高频,F/A/K,Y,2024-may-june 0510/11; 2026-may-june 0510/12,,exam-token
+R045,P1 高频,F,N,,,aggregate-metric
+R046,P1 高频,F/K,N,,,aggregate-metric
+R047,P1 高频,F/K,N,,,aggregate-metric
+R048,P1 高频,F/K,N,,,aggregate-metric
+R049,P3 低频·控制投入,F/K,Y,,,aggregate-metric
+R050,S 单独认证（考）,F/K,Y,,,aggregate-metric
+R051,S 单独认证（考）,F/K,N,,,aggregate-metric
+R052,S 单独认证（考）,F/K,N,,,aggregate-metric
+R053,S 单独认证（考）,F/K,N,,,aggregate-metric
+R054,S 单独认证（考）,F/K,N,,,aggregate-metric
+R055,S 单独认证（考）,F/K,N,,,aggregate-metric
+R056,P2 常考（输入体裁）,F/A/K,Y,,,aggregate-metric
+R057,P1/P2 考频条目,F,N,,,aggregate-metric
+R058,P1 高频·主战场,F/A/K,Y,,,aggregate-metric
+R059,P1 高频,F/K,Y,2024-may-june 0510/11,,exam-token
+R060,P1 高频,F/K,Y,2024-may-june 0510/11,,exam-token
+R061,P1 高频,F/K,Y,2024-may-june 0510/11,,exam-token
+R062,P1 高频,F/K,Y,2024-may-june 0510/11,,exam-token
+R063,P1 最高频·必练,F/A/K,Y,2024-may-june 0510/11; 2025-may-june 0510/13; 2026-march 0510/12; 2024-oct-nov 0510/13,,exam-token
+R064,P1 最高频·必练,F/A/K,Y,2024-may-june 0510/11; 2024-oct-nov 0510/13; 2025-oct-nov 0510/13; 2026-may-june 0510/12,,exam-token
+R065,P1 高频,F/K,Y,,,aggregate-metric
+R066,P1 高频,F/K,N,,,aggregate-metric
+R067,P1 高频,F/K,N,,,aggregate-metric
+R068,P1 高频,F/K,N,,,aggregate-metric
+R069,P1 高频,F/K,N,,,aggregate-metric
+R070,P1 高频,F/K,N,,,aggregate-metric
+R071,S 单独认证（考）,F/K,Y,,,aggregate-metric
+R072,S 单独认证（考）,F/K,N,,,aggregate-metric
+R073,X 非考核内容（考务）,F,N,,,aggregate-metric
+R074,X 非考核内容（考务）,F,N,,,aggregate-metric
+R075,X 非考核内容（考务）,F,N,,,aggregate-metric
+R076,X 非考核内容（考务）,F,N,,,aggregate-metric
+R077,X 非考核内容（考务）,F,N,,,aggregate-metric
+R078,S 单独认证（考）,F/K,N,,,aggregate-metric
+R079,S 单独认证（考）,F/K,N,,,aggregate-metric
+R080,S 单独认证（考）,F/K,N,,,aggregate-metric
+R081,S 单独认证（考）,F/K,N,,,aggregate-metric
+R082,X 非考核内容（说明/考务）,F,N,,,aggregate-metric
+R083,X 非考核内容（说明/考务）,F,N,,,aggregate-metric
+R084,X 非考核内容（说明/考务）,F,N,,,aggregate-metric
+R085,X 非考核内容（说明/考务）,F,N,,,aggregate-metric
+R086,X 非考核内容（说明/考务）,F,N,,,aggregate-metric
+R087,X 非考核内容（说明/考务）,F,N,,,aggregate-metric
+R088,X 非考核内容（说明/考务）,F,N,,,aggregate-metric
+R089,X 非考核内容（说明/考务）,F,N,,,aggregate-metric
+R090,X 非考核内容（说明/考务）,F,N,,,aggregate-metric
+R091,X 非考核内容（说明/考务）,F,N,,,aggregate-metric
+R092,X 非考核内容（说明/考务）,F,N,,,aggregate-metric
+R093,X 非考核内容（说明/考务）,F,N,,,aggregate-metric
+R094,X 非考核内容（说明/考务）,F,N,,,aggregate-metric
+R095,X 非考核内容（说明/考务）,F,N,,,aggregate-metric
+R096,X 非考核内容（说明/考务）,F,N,,,aggregate-metric
+R097,X 非考核内容（说明/考务）,F,N,,,aggregate-metric
+R098,X 非考核内容（说明/考务）,F,N,,,aggregate-metric
+R099,X 非考核内容（说明/考务）,F,N,,,aggregate-metric
+R100,X 非考核内容（说明/考务）,F,N,,,aggregate-metric
+R101,X 非考核内容（说明/考务）,F,N,,,aggregate-metric
+R102,X 非考核内容（说明/考务）,F,N,,,aggregate-metric
+R103,X 非考核内容（说明/考务）,F,N,,,aggregate-metric
+R104,B 0511 对照,F/A/K,Y,,,aggregate-metric
+R105,说明·非考核,F,N,,,aggregate-metric
+R106,B 0511 对照,F,N,,,aggregate-metric
+R107,说明·非考核,F,N,,,aggregate-metric
+R108,B 0511 对照,F,N,,,aggregate-metric
+R109,B 0511 对照,F,N,,,aggregate-metric
+R110,B 0511 对照,F,N,,,aggregate-metric
+R111,B 0511 对照,F,N,,,aggregate-metric
+R112,B 0511 对照,F,N,,,aggregate-metric

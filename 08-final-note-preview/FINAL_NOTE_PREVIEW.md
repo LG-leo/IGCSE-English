@@ -8,16 +8,16 @@
 >
 > | 层面 | 考频顺序（数字 = 已记录任务条数 / 出现次数） | 结论 |
 > |---|---|---|
-> | AO2 写作 | **W2 497 > W3 492 > W1 374 = W4 374**（196 份被点名卷覆盖率 100%） | 四条全考；W2/W3 高出的 123 条来自 summary 118 + short paragraph 5 |
+> | AO2 写作 | **W2 497 > W3 492 > W1 374 = W4 374**（被点名样本内覆盖率 100%；196 点名卷 / 190 含完整写作题卷） | 四条全考；W2/W3 高出的 123 条来自 summary 118 + short paragraph 5 |
 > | 写作体裁 | article 132 · summary 118 · informal email 111 · letter 75 · report 26 · review 20 · short paragraph 5 · essay 3 · 其余历史体裁 7 | **现行 2024–2026（34 条/17 卷）**：email 17；article 6；report 4；review 4；essay 3（letter/speech/account/nomination/short article 已不考） |
-> | 阅读 | R1 = R2 = R3 920 > R4 460（练习位，230 卷） | R1–R3 占 30/60 分；**R4 仅 E2/E4，15/60 分**（§3-R3 为 18 主题最低，50%） |
+> | 阅读 | R1 = R2 = R3 920 > R4 460（练习位，230 卷） | R1–R3 占 30/60 分；**R4 仅 E2/E4，15/60 分**（§3-Read-3 为 18 主题最低，50%） |
 > | 听力 | L1 = L2 = L3 1160 > L4 696（练习位，232 卷） | L1–L3 占 40/40 分；**L4 仅 E2/E4/E5，24/40 分**（60%） |
-> | 口语 | 58/58 场（100%） | 40 分；0510 **separately endorsed**（0% 总评），0511 计 25% |
-> | 跨主题主链 | summary（§3-R4 → §3-W3＋§3-W4，118 条）→ short paragraph（5 条）→ informal email（§3-W5＋§3-W1＋§3-W3）→ 正式扩展写作（加 §3-W2，263 条/190 卷） | 顺序按所依托 AO2 考频：W2 497 → W3 492 |
+> | 口语 | 考纲 58/58 场（档案 57/58 场有材料） | 40 分；0510 **separately endorsed**（0% 总评），0511 计 25% |
+> | 跨主题主链 | summary（§3-Read-4 → §3-Write-3＋§3-Write-4，118 条）→ short paragraph（5 条）→ informal email（§3-Write-5＋§3-Write-1＋§3-Write-3）→ 正式扩展写作（加 §3-Write-2；全历史含旧格式 263 条/190 卷，现行四体裁 17 条/17 卷） | 顺序按所依托 AO2 考频：W2 497 → W3 492 |
 >
 > **三类标记图例**：`P1 高频 / 最高频·必练`、`P2 常考`、`P3 低频·控制投入`、`S 单独认证（考）`、`X 非考核内容（说明/考务）`、`B 框架依据 / 0511 对照`。
 >
-> **口径声明（本前言对应修订 R001）**：考纲 §3 的 Content 行**没有小数编号**，`§3-R1…R4 / §3-W1…W5 / §3-L1…L4 / §3-S1…S5` 是本流程按出现顺序添加的位置号（非考纲原有编号）；原笔记的标签用法与 p.31 的分层声明逐字保留未改。
+> **口径声明（本前言对应修订 R001）**：考纲 §3 的 Content 行**没有小数编号**，`§3-Read-1…4 / §3-Write-1…5 / §3-Listen-1…4 / §3-Speak-1…5` 是本流程按出现顺序添加的位置号（非考纲原有编号）；原笔记的标签用法与 p.31 的分层声明逐字保留未改。
 
 > **【R001 · 考频校准】总纲｜来源：F/A/K** 定稿预览版：在 ORIGIN NOTE 原文上叠加考频校准层；原 112 个标题、全部编号与标签逐字保留、零删除。改动清单见 revisions.csv（R001–R112）。
 
@@ -112,9 +112,9 @@
 
 > **【R011 · 考频校准】P1 高频·框架｜来源：F/A/K** AO1–AO4 共 16 条；真正被真题写作题高频反复要求的是 AO2 的 W1–W4，其中 W2、W3 因 summary 题而条数最高。
 >
-> **AO2 考频置顶（F）**：W1–W4 在 196 份被点名读写卷中覆盖率均为 100%；任务条数 **W2 497 > W3 492 > W1 374 = W4 374**。W2/W3 多出的 123 条来自 summary（118）与 short paragraph（5），二者只计 W2/W3。
+> **AO2 考频置顶（F）**：W1–W4 在被点名样本内覆盖率均为 100%（196 份点名卷 / 190 份含完整写作题卷；非 230 份全档）；任务条数 **W2 497 > W3 492 > W1 374 = W4 374**。W2/W3 多出的 123 条来自 summary（118）与 short paragraph（5），二者只计 W2/W3。
 >
-> **AO1/AO3 口径（F）**：阅读 R1–R3 各 30/60 分、R4 15/60 分；听力 L1–L3 各 40/40 分、L4 24/40 分。**AO4（F）**：58/58 场次考，但 0510 为 separately endorsed（0% 总评）。
+> **AO1/AO3 口径（F）**：阅读 R1–R3 各 30/60 分、R4 15/60 分；听力 L1–L3 各 40/40 分、L4 24/40 分。**AO4（F）**：考纲 58/58 场必考（档案核对 57/58 场存有口试材料，2003-june 缺），但 0510 为 separately endorsed（0% 总评）。
 
 - **原文**："The assessment objectives (AOs) are:"
 - **释义**：AO 是"考生被考核的能力"，共四组：AO1 Reading（R1–R4）、AO2 Writing（W1–W4）、AO3 Listening（L1–L4）、AO4 Speaking（S1–S4），合计 16 条。AO 与 §3 的 Subject content 分工不同：AO 写"考什么能力"（用 demonstrate understanding / identify and select / communicate / organise / use 等可测动词），Subject content 写"学什么内容 + 建议怎么练"。
@@ -167,7 +167,7 @@
 
 #### AO2 Writing
 
-> **【R017 · 考频校准】P1 最高频｜来源：F/A/K** 考纲 AO2 = Writing；W1–W4 全部被考（覆盖率 196/196 = 100%），且高频差异只在题型位：W2 497 > W3 492 > W1 374 = W4 374。
+> **【R017 · 考频校准】P1 最高频｜来源：F/A/K** 考纲 AO2 = Writing；W1–W4 全部被考（被点名样本内覆盖率 196/196 = 100%），且高频差异只在题型位：W2 497 > W3 492 > W1 374 = W4 374。
 >
 > **真题措辞层（A/K）**：完整写作题固定两种指令槽——Exercise 5/Q16 为 `Write an email to a friend… In your email, you should: • … • … • …`（informal, content 6 + language 9）；Exercise 6/Q17–Q18 为 `Write an article / report / review / essay …, giving your views`（formal/semi-formal, content 6 + language 9）。summary 题（118 条，2002–2023）为 `Write a summary…`，只计 W2+W3（另加 AO1 R3）。
 
@@ -194,7 +194,7 @@
 >
 > **真题实际措辞（A/K）**：分点作答必须连成连贯文本——`In your email, you should: …` 之间用连接手段；summary 题要求把选出的要点「组织成连贯文本」（K 逐条标注 R3 + W2 + W3）。评分并入 `language (range, accuracy and organisation)` 的 organisation。考例：2024-may-june `0510/11 Q17`（review）；2023-oct-nov `0510/11 Q13`（summary，R3+W2+W3）。
 >
-> **复习优先级（F）**：W2 排 AO2 第 1；summary（历史）与 email/正式文本（现行）都要练分段与连接词（考纲 §3-W3 Examples：因果/递进/对比与让步三组）。
+> **复习优先级（F）**：W2 排 AO2 第 1；summary（历史）与 email/正式文本（现行）都要练分段与连接词（考纲 §3-Write-3 Examples：因果/递进/对比与让步三组）。
 
 - **原文**：`W2 organise ideas into coherent text using a range of linking devices`
 - **释义**：把观点组织成**连贯文本**（coherent text），并使用**多种连接手段**（a range of linking devices）——两个要求：结构连贯 + 连接词有变化（不是只用 and / but）。
@@ -218,7 +218,7 @@
 
 > **【R021 · 考频校准】P1 高频｜来源：F/A/K** W4 与 W1 同频（374 条 / 190 卷，1.97 条/卷），每份含完整写作题的现行卷 1:1 考两类语域各一次。
 >
-> **真题把语域固定成两个槽位（A/F）**：① Exercise 5/Q16 = **informal email**（给朋友/亲戚；全样本 111 条 / 111 卷，2024–2026 为 17 条 / 17 卷）；② Exercise 6/Q17–Q18 = **formal / semi-formal**（article/report/review/essay；全样本正式类 263 条 / 190 卷，现行 17 条 / 17 卷：article 6、report 4、review 4、essay 3）。同卷对照：2024-may-june `0510/11 Q16`（email）vs `Q17`（review）。
+> **真题把语域固定成两个槽位（A/F）**：① Exercise 5/Q16 = **informal email**（给朋友/亲戚；全样本 111 条 / 111 卷，2024–2026 为 17 条 / 17 卷）；② Exercise 6/Q17–Q18 = **formal / semi-formal**（article/report/review/essay；全样本正式/半正式类（含旧格式）263 条 / 190 卷，其中现行四体裁 181 条 / 185 卷；现行 2024–2026 为 17 条 / 17 卷：article 6、report 4、review 4、essay 3）。同卷对照：2024-may-june `0510/11 Q16`（email）vs `Q17`（review）。
 >
 > **历史体裁（A）**：旧卷还考 letter 75、speech 2、account 2、short article 2、nomination 1（合计 82 条），现行 2024–2026 已不出现。
 
@@ -274,7 +274,7 @@
 
 #### AO4 Speaking
 
-> **【R027 · 考频校准】S 单独认证（考）｜来源：F** 每场必考（58/58 场次，40 分 = 4 维度×10）；0510 下 separately endorsed，不计总评；0511 下计 25%。
+> **【R027 · 考频校准】S 单独认证（考）｜来源：F** 考纲每场必考（58/58 场；档案 57/58 场有口试材料，2003-june 缺），40 分 = 4 维度×10；0510 下 separately endorsed，不计总评；0511 下计 25%。
 
 - **原文**："Candidates will be assessed on their ability to: S1 … S2 … S3 … S4 …"
 - **释义**：口语能力四条：内容传达（S1）、语言控制（S2）、回应展开与沟通维持（S3）、语音语调控制（S4）。四条与 §4 Speaking assessment criteria 的四项评分维度 grammar / vocabulary / development / pronunciation 呈对应关系（p.24）。
@@ -282,7 +282,7 @@
 
 ##### S1 communicate a range of ideas, facts and opinions
 
-> **【R028 · 考频校准】S 单独认证（考）｜来源：F/K** 口语 5 个内容点均在每场 Part 1–3 覆盖（58/58 = 100%）；Speaking 单独认证，不计入 0510 总评。
+> **【R028 · 考频校准】S 单独认证（考）｜来源：F/K** 考纲要求口语 5 个内容点在每场 Part 1–3 覆盖（58/58 场；档案 57/58 场有材料，2003-june 缺）；Speaking 单独认证，不计入 0510 总评。
 
 - **原文**：`S1 communicate a range of ideas, facts and opinions`
 - **释义**：传达**一系列**观点、事实与看法（a range of ideas, facts and opinions）——"range"要求内容有广度，不是只答一句。
@@ -291,7 +291,7 @@
 
 ##### S2 demonstrate control of a range of vocabulary and grammatical structures
 
-> **【R029 · 考频校准】S 单独认证（考）｜来源：F/K** 口语 5 个内容点均在每场 Part 1–3 覆盖（58/58 = 100%）；Speaking 单独认证，不计入 0510 总评。
+> **【R029 · 考频校准】S 单独认证（考）｜来源：F/K** 考纲要求口语 5 个内容点在每场 Part 1–3 覆盖（58/58 场；档案 57/58 场有材料，2003-june 缺）；Speaking 单独认证，不计入 0510 总评。
 
 - **原文**：`S2 demonstrate control of a range of vocabulary and grammatical structures`
 - **释义**：表现出对**多种词汇与语法结构**的**掌控**（control）——评分表把它拆成 grammar 与 vocabulary 两个维度，各 10 分（p.24–26）。
@@ -300,7 +300,7 @@
 
 ##### S3 develop responses and maintain communication
 
-> **【R030 · 考频校准】S 单独认证（考）｜来源：F/K** 口语 5 个内容点均在每场 Part 1–3 覆盖（58/58 = 100%）；Speaking 单独认证，不计入 0510 总评。
+> **【R030 · 考频校准】S 单独认证（考）｜来源：F/K** 考纲要求口语 5 个内容点在每场 Part 1–3 覆盖（58/58 场；档案 57/58 场有材料，2003-june 缺）；Speaking 单独认证，不计入 0510 总评。
 
 - **原文**：`S3 develop responses and maintain communication`
 - **释义**：**展开回应**（develop responses）并**维持沟通**（maintain communication）——评分表的 development 维度（Level 5，p.25）即两条描述："responses are relevant and consistently well-developed" 与 "communication is maintained with ease"。
@@ -309,7 +309,7 @@
 
 ##### S4 demonstrate control of pronunciation and intonation
 
-> **【R031 · 考频校准】S 单独认证（考）｜来源：F/K** 口语 5 个内容点均在每场 Part 1–3 覆盖（58/58 = 100%）；Speaking 单独认证，不计入 0510 总评。
+> **【R031 · 考频校准】S 单独认证（考）｜来源：F/K** 考纲要求口语 5 个内容点在每场 Part 1–3 覆盖（58/58 场；档案 57/58 场有材料，2003-june 缺）；Speaking 单独认证，不计入 0510 总评。
 
 - **原文**：`S4 demonstrate control of pronunciation and intonation`
 - **释义**：表现出对**发音与语调**的掌控——评分表 pronunciation 维度同时看 pronunciation 清晰度与 intonation 的有效使用（p.25–26）。
@@ -360,14 +360,14 @@
 
 > **【R034 · 考频校准】P1 高频｜来源：F** 阅读主题四条的现行试卷出现次数：R1=R2=R3 920/920（100%，E1–E4），R4 460/920（50%，仅 E2/E4）。
 >
-> **考频置顶（F）**：§3 四技能 18 主题中，阅读 R1/R2/R4 并列第 1 档（100%），§3-R3（understand what is implied → R4）为全表最低（50%，排名 18/18）。阅读题位共 4 练习、30/60 分；E2/E4 同时承担 R4。
+> **考频置顶（F）**：§3 四技能 18 主题中，阅读 R1/R2/R4 并列第 1 档（100%），§3-Read-3（understand what is implied → R4）为全表最低（50%，排名 18/18）。阅读题位共 4 练习、30/60 分；E2/E4 同时承担 R4。
 
 - **原文**："Learners should be introduced to a range of different text types on a variety of topics and are encouraged to read widely in English both in class and at home."
 - **释义**：阅读板块的总要求——接触多种文本类型（range of different text types）与多种话题，并在课内外**广泛阅读**（read widely in English both in class and at home）。下方 4 条 Content 与右栏 Examples 对应 AO1 的 R1–R4。
 
 #### identify and understand factual information, ideas and arguments in a range of texts
 
-> **【R035 · 考频校准】P1 高频｜来源：F/K** 映射 R1（§3-R1）：E1–E4 全考；920 次（230 卷×4 练习），30/60 marks。
+> **【R035 · 考频校准】P1 高频｜来源：F/K** 映射 R1（§3-Read-1）：E1–E4 全考；920 次（230 卷×4 练习），30/60 marks。
 
 - **原文（Content）**：`identify and understand factual information, ideas and arguments in a range of texts`
 - **释义**：在多种文本中**识别并理解**三类对象：事实信息（factual information）、观点（ideas）、论证（arguments）。注意"arguments"与"opinions"不同：opinion 是立场，argument 是支撑立场的理由链；考纲在 Writing 第 1 条与 Reading 第 1 条都并列使用 ideas and arguments。
@@ -380,7 +380,7 @@
 
 #### identify and understand ideas, opinions and attitudes, in a range of texts and the connections between them
 
-> **【R036 · 考频校准】P1 高频｜来源：F/K** 映射 R2（§3-R2）：E1–E4 全考；920 次，30/60 marks。
+> **【R036 · 考频校准】P1 高频｜来源：F/K** 映射 R2（§3-Read-2）：E1–E4 全考；920 次，30/60 marks。
 
 - **原文（Content）**：`identify and understand ideas, opinions and attitudes, in a range of texts and the connections between them`
 - **释义**：在多种文本中识别并理解观点（ideas）、看法（opinions）、态度（attitudes），**以及它们之间的关联**（the connections between them）。"attitudes"指作者/人物的立场倾向（支持、反对、保留、担忧等），常不直接说出。
@@ -393,7 +393,7 @@
 
 #### understand what is implied but not directly stated
 
-> **【R037 · 考频校准】P3 低频·控制投入｜来源：F/K** 映射 R4（§3-R3）：仅 E2、E4 考；460 次（50%，全 18 主题最低，第 18 名），15/60 marks。
+> **【R037 · 考频校准】P3 低频·控制投入｜来源：F/K** 映射 R4（§3-Read-3）：仅 E2、E4 考；460 次（50%，全 18 主题最低，第 18 名），15/60 marks。
 >
 > **定稿校准**：不是不考——每份读写卷的 E2 与 E4 必含 R4；只是题位少（2/4 练习），复习投入应低于 R1/R2/R3，但必须保留推断词义/作者态度/文本目的的专项练习。
 
@@ -408,9 +408,9 @@
 
 #### select relevant details when reading for a specific purpose
 
-> **【R038 · 考频校准】P1 高频｜来源：F/A/K** 映射 R3（§3-R4）：阅读 E1–E4 全考；920 次（100%），30/60 marks。
+> **【R038 · 考频校准】P1 高频｜来源：F/A/K** 映射 R3（§3-Read-4）：阅读 E1–E4 全考；920 次（100%），30/60 marks。
 >
-> **跨主题高频桥（A/K）**：§3-R4 还通过写作联合题出现 123 次——summary 118 条（R3+W2+W3）＋ short paragraph 5 条（R3+W2）。这是阅读唯一直接跨到 AO2 的高频接口，对应 §3-W3 与 §3-W4。
+> **跨主题高频桥（A/K）**：§3-Read-4 还通过写作联合题出现 123 次——summary 118 条（R3+W2+W3）＋ short paragraph 5 条（R3+W2）。这是阅读唯一直接跨到 AO2 的高频接口，对应 §3-Write-3 与 §3-Write-4。
 >
 > **考例（K）**：2023-oct-nov `0510/11 Q13`（概括去音乐节的建议，R3+W2+W3）；2020-may-june `0510/11 Q12`（概括 Arctic World Archive 为何安全）。
 
@@ -425,18 +425,18 @@
 
 ### Writing
 
-> **【R039 · 考频校准】P1 最高频｜来源：F/A/K** 写作五条 Content 主题按考频排序：**§3-W3（497）> §3-W4（492）> §3-W1（374）= §3-W2（374）= §3-W5（374）**。
+> **【R039 · 考频校准】P1 最高频｜来源：F/A/K** 写作五条 Content 主题按考频排序：**§3-Write-3（497）> §3-Write-4（492）> §3-Write-1（374）= §3-Write-2（374）= §3-Write-5（374）**。
 >
 > **现行卷真实结构（A）**：每卷两道写作题——Exercise 5 非正式 email（Q16）+ Exercise 6 formal/semi-formal article/report/review/essay（Q17，个别 variant Q18）；每道 15 分 = content 6 + language 9，120–160 词。2024–2026 共 34 条 / 17 卷。
 >
-> **历史联合题（A/K）**：summary 118 条（2002–2023，2024 起取消）与 short paragraph 5 条（2002–2005）只计 §3-W3/§3-W4（或仅 §3-W3），是 W2/W3 条数高于 W1/W4 的原因。
+> **历史联合题（A/K）**：summary 118 条（2002–2023，2024 起取消）与 short paragraph 5 条（2002–2005）只计 §3-Write-3/§3-Write-4（或仅 §3-Write-3），是 W2/W3 条数高于 W1/W4 的原因。
 
 - **原文**："Learners should practise writing for different purposes and different audiences. Learners should understand the features of different text types and should be encouraged to plan, draft and check their writing."
 - **释义**：写作板块总要求——为不同目的与读者练习写作；理解不同文本类型的特征（features of different text types）；并养成 **plan, draft and check**（计划、起草、检查）的写作流程。下方 5 条 Content 对应 AO2 的 W1–W4。
 
 #### communicate factual information, ideas and arguments clearly and with expansion
 
-> **【R040 · 考频校准】P1 高频｜来源：F/A/K** 映射 §3-W1 → W1：374 条 / 190 卷（每份完整写作题）；占比 374/497 = 84.8%（段内第 3 档）。
+> **【R040 · 考频校准】P1 高频｜来源：F/A/K** 映射 §3-Write-1 → W1：374 条 / 190 卷（每份完整写作题）；占比 374/497 = 75.3%（段内第 3 档）。
 >
 > **用真题措辞重述**：把题目 3 个 bullet（或 AND 两任务）逐条展开成段，即 content（task fulfilment and development of ideas）6 分的来源；不是自由发挥——偏离 bullet 即 task fulfilment 失分。考例：2024-may-june `0510/11 Q16`。summary 不考 W1。
 
@@ -452,7 +452,7 @@
 
 #### produce written texts that show control of language
 
-> **【R041 · 考频校准】P1 高频｜来源：F/A/K** 映射 §3-W2 → W3（accuracy 侧）：374 条 / 190 卷，占 84.8%。
+> **【R041 · 考频校准】P1 高频｜来源：F/A/K** 映射 §3-Write-2 → W3（accuracy 侧）：374 条 / 190 卷，占 75.3%。
 >
 > **真题措辞（A）**：评分 language 9 分中的 accuracy（拼写、标点、时态一致、词形）；短小失分而非内容。考例：2024-may-june `0510/11 Q17`；旧卷 2010-nov `0510/11 Exercise 6`（5+5 制）。
 
@@ -467,9 +467,9 @@
 
 #### select and organise relevant information and ideas into coherent text using appropriate linking devices
 
-> **【R042 · 考频校准】P1 最高频｜来源：F/A/K** 映射 §3-W3 → W2（organisation 侧）：**497 条 / 196 卷，全段第 1**（374 完整写作题 + 118 summary + 5 short paragraph）。
+> **【R042 · 考频校准】P1 最高频｜来源：F/A/K** 映射 §3-Write-3 → W2（organisation 侧）：**497 条 / 196 卷，全段第 1**（374 完整写作题 + 118 summary + 5 short paragraph）。
 >
-> **真题措辞（A/K）**：`In your email, you should…` 分点需成连贯文本；summary `Write a summary…` 要求选点后按因果/递进/对比组织（考纲 §3-W3 Examples 三组连接词）。考例：2023-oct-nov `0510/11 Q13`（summary）；2024-may-june `0510/11 Q17`（review）。
+> **真题措辞（A/K）**：`In your email, you should…` 分点需成连贯文本；summary `Write a summary…` 要求选点后按因果/递进/对比组织（考纲 §3-Write-3 Examples 三组连接词）。考例：2023-oct-nov `0510/11 Q13`（summary）；2024-may-june `0510/11 Q17`（review）。
 
 - **原文（Content）**：`select and organise relevant information and ideas into coherent text using appropriate linking devices`
 - **释义**：选取并组织相关信息与观点成为**连贯文本**（coherent text），使用**恰当的连接手段**（appropriate linking devices）——三步：select（筛选）→ organise（排序/分段）→ link（连接）。
@@ -481,7 +481,7 @@
 
 #### produce written texts with a range of grammatical and lexical structures
 
-> **【R043 · 考频校准】P1 高频｜来源：F/A/K** 映射 §3-W4 → W3（range 侧）：**492 条 / 196 卷，全段第 2**（374 完整写作题 + 118 summary，改写要点同时考词汇与句式多样性）。
+> **【R043 · 考频校准】P1 高频｜来源：F/A/K** 映射 §3-Write-4 → W3（range 侧）：**492 条 / 196 卷，全段第 2**（374 完整写作题 + 118 summary，改写要点同时考词汇与句式多样性）。
 >
 > **真题落点（A/K）**：language 9 分中的 range——条件句、不同时态、复杂句、搭配与同义替换；summary 用「自己的话」即直接考 lexical/grammatical range（K 标 W3）。考例：2024-may-june `0510/11 Q17`；2023-oct-nov `0510/11 Q13`。
 
@@ -496,7 +496,7 @@
 
 #### respond to a written stimulus and use appropriate register, style and format for the given purpose and audience
 
-> **【R044 · 考频校准】P1 高频｜来源：F/A/K** 映射 §3-W5 → W4：374 条 / 190 卷（84.8%，段内第 3 档）；每卷两个相反语域槽位各 1 题。
+> **【R044 · 考频校准】P1 高频｜来源：F/A/K** 映射 §3-Write-5 → W4：374 条 / 190 卷（75.3%，段内第 3 档）；每卷两个相反语域槽位各 1 题。
 >
 > **真题体裁分布（A/F，全样本 497 条）**：article 132、summary 118、informal email（含旧 email）111、letter 75、report 26、review 20、short paragraph 5、essay 3、speech/account/short article 各 2、nomination 1。**现行 2024–2026（34 条/17 卷）**：email 17；article 6；report 4；review 4；essay 3。letter/speech/account/short article/nomination 为旧格式历史体裁，现行不再出现。
 >
@@ -575,16 +575,16 @@
 
 ### Speaking
 
-> **【R050 · 考频校准】S 单独认证（考）｜来源：F/K** 口语五条主题在每场 Part 1–3 均覆盖；58/58 场次（100%），40 分（Grammar / Vocabulary / Development / Pronunciation 各 10）；0510 下 separately endorsed，不计总评。
+> **【R050 · 考频校准】S 单独认证（考）｜来源：F/K** 口语五条主题考纲要求在每场 Part 1–3 覆盖（58/58 场；档案 57/58 场有材料，2003-june 缺），40 分（Grammar / Vocabulary / Development / Pronunciation 各 10）；0510 下 separately endorsed，不计总评。
 >
-> **频率说明（F）**：口语每场必考但单独认证，不进入 0510 的 70%+30% 总评；0511 才按 Paper 3 25% 计入。本流程 06/07 的考频表把口语列为 58/58 场、不做卷面题位统计。
+> **频率说明（F）**：口语每场必考但单独认证，不进入 0510 的 70%+30% 总评；0511 才按 Paper 3 25% 计入。本流程 06/07 的考频表把口语列为考纲口径 58/58 场（档案 57/58 场有材料），不做卷面题位统计。
 
 - **原文**："Learners should be encouraged to speak in a range of different situations and for different purposes, including brief transactions, conversations, expressing their opinions, and giving short talks on a range of topics."
 - **释义**：口语板块总要求——在多种情境与目的下开口：简短事务性交流（brief transactions）、对话（conversations）、表达看法（expressing their opinions）、就多种话题做简短发言（giving short talks）。下方 5 条 Content 对应 AO4 的 S1–S4。
 
 #### communicate factual information, ideas and opinions with expansion
 
-> **【R051 · 考频校准】S 单独认证（考）｜来源：F/K** 映射 S1：Part 1–3 全程；58/58 场（100%）；Development 10 分维度。
+> **【R051 · 考频校准】S 单独认证（考）｜来源：F/K** 映射 S1：Part 1–3 全程；58/58 场（考纲；档案 57/58 场有材料）；Development 10 分维度。
 
 - **原文（Content）**：`communicate factual information, ideas and opinions with expansion`
 - **释义**：传达事实信息、观点与看法并**展开**（with expansion）——考纲在 Examples 栏给出"展开的六种方式"：举例（exemplifying）、给理由（justifying）、比较对照（comparing and contrasting）、推测（speculating）、澄清（clarifying statements），以及功能性语言与话题范围。
@@ -599,7 +599,7 @@
 
 #### produce coherent and relevant responses
 
-> **【R052 · 考频校准】S 单独认证（考）｜来源：F/K** 映射 S3：Part 2–3；58/58 场；Development 10 分。
+> **【R052 · 考频校准】S 单独认证（考）｜来源：F/K** 映射 S3：Part 2–3；58/58 场（考纲；档案 57/58 场有材料）；Development 10 分。
 
 - **原文（Content）**：`produce coherent and relevant responses`
 - **释义**：产出**连贯且切题**的回应（coherent and relevant）——考纲给出的两个抓手：不会说某个词时**改述**（paraphrasing），以及用**话语标记**（discourse markers）把观点串起来（递进、时间顺序、因果、对比四类）。
@@ -611,7 +611,7 @@
 
 #### engage in different types of interaction (e.g., conversation, short talk, interview)
 
-> **【R053 · 考频校准】S 单独认证（考）｜来源：F/K** 映射 S3：Part 1 Interview、Part 2 Short talk、Part 3 Discussion；58/58 场。
+> **【R053 · 考频校准】S 单独认证（考）｜来源：F/K** 映射 S3：Part 1 Interview、Part 2 Short talk、Part 3 Discussion；58/58 场（考纲；档案 57/58 场有材料）。
 
 - **原文（Content）**：`engage in different types of interaction (e.g., conversation, short talk, interview)`
 - **释义**：参与不同类型的互动——考纲列出三类：interviews（访谈，事务性对话 factual information）、short talks（短讲：描述事件、给理由、给出并解释观点）、conversations（对话：讨论话题或描述较抽象的观点）；并列出互动技能：initiating（发起）、responding（回应）、asking for clarification（请求澄清）、clarifying meaning（澄清意思）、turn-taking（轮流发言）。
@@ -625,7 +625,7 @@
 
 #### produce responses using a range of grammatical and lexical structures
 
-> **【R054 · 考频校准】S 单独认证（考）｜来源：F/K** 映射 S2：Grammar 10 + Vocabulary 10；58/58 场。
+> **【R054 · 考频校准】S 单独认证（考）｜来源：F/K** 映射 S2：Grammar 10 + Vocabulary 10；58/58 场（考纲；档案 57/58 场有材料）。
 
 - **原文（Content）**：`produce responses using a range of grammatical and lexical structures`
 - **释义**：用**多种语法与词汇结构**作答——与 Writing 第 4 条同构（不同动词形式与时态、条件句、多种句式；固定短语、短语动词、搭配、习语；用同义词避免重复），只是载体从"写"换成"说"。
@@ -638,7 +638,7 @@
 
 #### communicate showing control of pronunciation and intonation
 
-> **【R055 · 考频校准】S 单独认证（考）｜来源：F/K** 映射 S4：Pronunciation 10 分；58/58 场。
+> **【R055 · 考频校准】S 单独认证（考）｜来源：F/K** 映射 S4：Pronunciation 10 分；58/58 场（考纲；档案 57/58 场有材料）。
 
 - **原文（Content）**：`communicate showing control of pronunciation and intonation`
 - **释义**：沟通时表现出对**发音与语调**的掌控——考纲拆成四项：新词/短语/结构的发音、语调模式（从句中的升调与降调）、词内**音节重音**（syllable stress）、**句子重音**（sentence stress，用于对比或强调）。
@@ -829,7 +829,7 @@
 
 ### Paper 3 – Speaking
 
-> **【R071 · 考频校准】S 单独认证（考）｜来源：F/K** 40 分、约 10–15 分钟、录音、校内评卷 + 外部审核；58/58 场次（100%）但 0510 为 separately endorsed（不计总评）。
+> **【R071 · 考频校准】S 单独认证（考）｜来源：F/K** 40 分、约 10–15 分钟、录音、校内评卷 + 外部审核；考纲 58/58 场必考（档案 57/58 场有材料，2003-june 缺）但 0510 为 separately endorsed（不计总评）。
 >
 > **考频口径（F）**：口语不计入 0510 的 70% + 30%；0511 中占 Paper 3 25% 总权重。Part 1–3 计分（Introduction / Warm-up 明确 not assessed）。
 
@@ -840,7 +840,7 @@
 
 #### Description of the Speaking test
 
-> **【R072 · 考频校准】S 单独认证（考）｜来源：F/K** 口试五段流程；只有 Part 1 Interview / Part 2 Short talk / Part 3 Discussion 三段 assessed；58/58 场次。
+> **【R072 · 考频校准】S 单独认证（考）｜来源：F/K** 口试五段流程；只有 Part 1 Interview / Part 2 Short talk / Part 3 Discussion 三段 assessed；58/58 场（考纲；档案 57/58 场有材料）。
 
 - **原文（表，p.22，逐字照抄）**：
 
