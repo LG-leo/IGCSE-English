@@ -1,6 +1,6 @@
 # IGCSE English as a Second Language（0510 / 0511）备考仓库
 
-一份**可执行的备考系统**：考纲笔记 → 考频命题地图 → 官方写作评分标准 → 34 道现行写作题库 → 原创示范 → 6 周自学工作簿；外加一套本地历年真题档案（85 场、2,200 份 PDF）。
+一份**可执行的备考系统**：三条主线——**写作**（官方分档 + 34 题 W1–W4 分层 + 6 篇示范 + 6 周计划 + 自评/重写闭环）、**阅读**（R-L1–R-L4 分层 + wpm/定位/限时 + 17 卷六周）、**听力**（L-L1–L-L4 分层 + 倍速/语速 + 18 套六周）——外加考纲笔记、考频命题地图与本地历年真题档案（85 场、2,200 份 PDF）。**口语不做**（需真人互动）。
 
 - **科目**：Cambridge IGCSE English as a Second Language — **0510**（Speaking Endorsement）与 **0511**（Count-in Speaking）
 - **考纲版本**：2024–2026（`637160-2024-2026-syllabus.pdf` / `637163-2024-2026-syllabus.pdf`）
@@ -14,9 +14,12 @@
 
 | 你想做的事 | 打开 |
 |---|---|
-| **练写作、拿分数**（推荐主线） | `WRITING_MARK_SCHEME.md` → `CURRENT_WRITING_TASKS_2024_2026.md` → 写 → `MODEL_ANSWERS.md` → `SELF_STUDY_WORKBOOK.md` |
+| **练写作、拿分数**（主线 1） | `WRITING_MARK_SCHEME.md` → `CURRENT_WRITING_TASKS_2024_2026.md`（34 题，W1–W4 分层）→ 写 → `MODEL_ANSWERS.md` → `SELF_STUDY_WORKBOOK.md`（六周按层推进） |
+| **练阅读**（主线 2） | `READING_TRACK.md`（R-L1–R-L4、150–220 wpm、定位 ≤15–45 秒、E1–E4 限时、17 卷 Set A–D + 六周计划） |
+| **练听力**（主线 3） | `LISTENING_TRACK.md`（L-L1–L-L4、0.85×–1.1× 倍速、E1–E5 分项达标、18 套六周；音频说明与 `fetch_audio.py`） |
 | 搞清「考纲到底考什么、怎么被真题考」 | `ORIGIN_NOTE.md`（考纲逐节笔记）、`AO2_SYLLABUS` 系列（`04-ao2-read-from-syllabus/`） |
 | 看哪类题/哪个技能最常考 | `06-frequency-in-exam/EXAM_FREQUENCY.md`（AO2 考频）、`07-frequency-of-topic-in-exam/TOPIC_FREQUENCY.md`（18 主题）、`08-cross-topic/CROSS_TOPIC_MAP.md`（跨主题组合）；交付表在 `09/10/11-*` |
+| 口语（Paper 3） | 本仓库**不做**口语训练线（需真人搭档与即时反馈）；考纲与评分标准见 `ORIGIN_NOTE.md` §4 与 `04-*` |
 | 找真题、答案、原文 | `past_papers/`（先读 `past_papers/README.md` 与 `past_papers/INDEX.md`） |
 | 复核数据口径与已知缺口 | `AUDIT_REPORT.md`、`AUDIT_FIX_RECORD.md`、`FLOW_RUN.md`、`FLOW_RUN_NOTE4.md` |
 
@@ -26,17 +29,19 @@
 
 ## 2. 仓库资产清单
 
-### 2.1 写作训练系统（本次新增）
+### 2.1 三条训练主线（本次新增）
 
 | 文件 | 内容 | 来源 / 校验 |
 |---|---|---|
 | `WRITING_MARK_SCHEME.md` | 2024–2026 现行 Paper 1 Writing 官方分档：**Table A Content（6 分）** 与 **Table B Language（9 分）** 逐条原文 + 中文拆解 + 自评表 | 从 `past_papers/0510/` 的 **17 份** Paper 1 ms（`ms_11/12/13`，2024–2026）提取；17/17 规范化文本哈希一致（2026 版含水印与两处逗号差异，分档措辞相同） |
-| `CURRENT_WRITING_TASKS_2024_2026.md` | **34 道现行写作真题**（17 卷）：informal email 17、article 6、report 4、review 4、essay 3；逐题带场次 / 卷号 / 题号 / 体裁 / 题面 | 取自 `REAL_AO2_LIST.md`，题量与 `tools/note3_metrics.json` 自动校验一致 |
+| `CURRENT_WRITING_TASKS_2024_2026.md` | **34 道现行写作真题**（17 卷）：informal email 17、article 6、report 4、review 4、essay 3；逐题带场次 / 卷号 / 题号 / 体裁 / 题面 + **难度层 W1–W4**（W1 3 / W2 19 / W3 9 / W4 3，含目标档与升级门槛） | 取自 `REAL_AO2_LIST.md`；题量、体裁分布与层计数由脚本断言 |
 | `MODEL_ANSWERS.md` | **6 篇原创示范**（email ×2、article、review、report、essay），逐篇标注 bullet 覆盖、分档依据、可迁移句型 | 对应真实 2024–2026 题面；**非官方范文**，仅作一种可达写法 |
-| `SELF_STUDY_WORKBOOK.md` | 6 周 × 每周 4 次的自学计划、45–60 分钟流程、五体裁速查、自评表、错误日志模板、进度表 | 与评分表、题库、示范互相引用 |
+| `SELF_STUDY_WORKBOOK.md` | **写作主线**：6 周 × 每周 4 次按 W 层推进的计划、45–60 分钟流程、五体裁速查、自评表、错误日志、进度表 | 与评分表、题库 W 层、示范互相引用 |
+| `READING_TRACK.md` | **阅读主线**：E1–E4 结构（30 分）、R-L1–R-L4 级别（目标分/通读 150→220 wpm/定位 45→15 秒/限时 55→38 min）、题型打法、17 卷 Set A–D 与六周计划、错误码 | 据 2024–2026 现行卷 `qp` + `ms` 结构与分值核对；级别为训练标尺（非官方等级线） |
+| `LISTENING_TRACK.md` | **听力主线**：E1–E5 结构（40 分）、L-L1–L-L4 级别（17–20 → 33–40/40；0.85×→1.1×；≈85→110 wpm 折算；分项达标表）、播放两遍规则、18 套六周、错误码 + 音频说明 | 18 份现行 `qp`/`qr`/`ms`；转写稿中位约 4,300 词/套；音频 0 个（拉取方法见 §2.3） |
 | `tools/build_writing_materials.py` | 生成评分标准与题库的脚本（含核验断言） | 可复跑；`pypdf` 读取 ms/qp |
 
-> 这四份文件补上了此前缺失的三块：**分档标准**（不再只躺在 ms PDF 里）、**现行题量化的练习池**、**写后自评—对照—重写的反馈流程**。
+> 写作四件套补上此前缺失的三块：**分档标准**（不再只躺在 ms PDF 里）、**现行题量化的练习池（带 W1–W4 难度层）**、**写后自评—对照—重写闭环**；`READING_TRACK.md` 与 `LISTENING_TRACK.md` 把同一套「分级 → 限时 → 对 ms → 证据句/错误码 → 重做」推广到阅读与听力，三条线各有独立级别与六周计划；**口语不做**。
 
 ### 2.2 考纲与考频（Note 3 / Note 4 flow 产物）
 
@@ -84,7 +89,11 @@
 3. **每篇的判分**：只用官方 Table A/B 档位描述与 §5 自评表；每项必须写「证据句」；不凭感觉给分。
 4. **对照示范**：读 `MODEL_ANSWERS.md` 只抽结构骨架、衔接与 2–3 个可迁移句型；**不要背范文**，考官看的是回应题目。
 5. **外部校准**：每 1–2 周找老师/同伴按同一张表复评 1 篇（见工作簿 §5）；自评与复评的分歧就是下一周重点。
-6. **阅读保持**：每周 2 次、每次 20 分钟做现行 Paper 1 的 E1–E4，用同场 `ms` 对答案并归档错因（工作簿 §7）。
+6. **阅读保持**：只跑写作线时，每周 2 次 × 20 分钟做现行 Paper 1 的 E1–E4（工作簿 §7）；若把阅读当独立主线，改用 `READING_TRACK.md` 的六周计划（R-L1–R-L4，带速度与限时）。
+
+**阅读主线（6 周）**：`READING_TRACK.md` — 从 E1+E3 细节（R-L1，150 wpm、E1+E3 ≤20 min）→ E1–E3（R-L2，175 wpm、≤27 min）→ 全卷（R-L3，200 wpm、≤45 min）→ 全卷 ≤38 min / ≥27 分（R-L4，220 wpm）；17 卷按 Set A–D 分六周，逐卷对同场 `ms` 记错误码。
+
+**听力主线（6 周）**：`LISTENING_TRACK.md` — L-L1（0.85×，目标 17–20/40）→ L-L2（0.95×，21–26/40）→ L-L3（1.0× 考试原速，27–32/40）→ L-L4（1.1× 抗压 + 1.0× 模考，33–40/40）；18 套 2024–2026 卷按每周 3 套排满六周。**音频未下载（0 个）**：先用 `qr` 转写稿做预测/定位过渡，或运行 `past_papers/tools/fetch_audio.py --code 0510` 拉取原声后再练真实辨音。
 
 ---
 
@@ -93,7 +102,8 @@
 - **考频数字是「已记录条目」的下界**，不是对 478 份读写/听力 PDF 的重新普查：覆盖 57 个场次、196 个点名卷号；档案共 230 份读写卷，其中 46 份未与账本卷号对齐（37 未逐条点名、3 提取失败、6 旧命名），另有约 42 卷 summary 未逐条列。覆盖率「100%」只指被点名样本内。明细见 `06-frequency-in-exam/EXAM_FREQUENCY.md` §1.1 与 `AUDIT_FIX_RECORD.md`。
 - **阅读/听力主题次数**是现行结构等效值（卷数 × 练习位）；**口语**按考纲 58/58 场必考计，档案核对 57/58 场有口试材料（2003-june 缺）。
 - **`MODEL_ANSWERS.md` 是原创示范，非 Cambridge 官方答案**；官方只发布 mark scheme 与 examiner report，不发布范文。示范用于对照分档，不是标准答案。
-- **口语**：本仓库没有口语对练系统；口语 25% 权重（仅 0511 计入总评；0510 为 separately endorsed）需要真人搭档/老师。
+- **口语**：本仓库**不做**口语训练线；口语 25% 权重（仅 0511 计入总评；0510 为 separately endorsed）需要真人搭档/老师。
+- **阅读/听力的级别与速度**（R-L1–R-L4、L-L1–L-L4、wpm、定位秒数、限时）均为本仓库训练标尺，不是 Cambridge 官方等级线或官方评分表；听力倍速与 wpm 折算依据转写稿中位约 4,300 词 / 约 44 分钟音频内容（50 分钟含 6 分钟转涂），用原声音频时以 1.0× 为考试原速。
 - **写作反馈**：自评 + 重写能抓住要点遗漏、结构、明显语言错误；最终 band 仍以考官/教师判断为准。
 - **真题版权**：`past_papers/` 为本地个人学习档案，已写入 `.gitignore`，请勿再分发；`WRITING_MARK_SCHEME.md` 仅引用分档原文并注明版权归属。
 - **口径与版本**：考纲 2024–2026；`ORIGIN_NOTE.md` 原文不含本次流程新增的 `§3-*` 位置号，定稿预览对原文零删除；历史审计与修复记录均保留在 `AUDIT_*.md`。
@@ -107,7 +117,9 @@
 | `WRITING_MARK_SCHEME.md` | 官方写作分档（Table A/B）+ 自评方法 |
 | `CURRENT_WRITING_TASKS_2024_2026.md` | 34 道现行写作题（可直接打印/抽题） |
 | `MODEL_ANSWERS.md` | 6 篇原创示范 + 分档批注 |
-| `SELF_STUDY_WORKBOOK.md` | 6 周计划 + 每次流程 + 模板 + 进度表 |
+| `SELF_STUDY_WORKBOOK.md` | 写作主线：6 周按 W 层推进 + 每次流程 + 模板 + 进度表 |
+| `READING_TRACK.md` | 阅读主线：R-L1–R-L4 分层 + wpm/定位/限时 + 17 卷六周 |
+| `LISTENING_TRACK.md` | 听力主线：L-L1–L-L4 分层 + 倍速/语速 + 18 套六周 |
 | `ORIGIN_NOTE.md` / `REAL_AO2_LIST.md` / `KNOWLEDGE_IN_EXAM_LIST.md` | 考纲笔记 / 真题写作任务清单 / 2020–2026 逐卷知识映射 |
 | `FLOW_RUN.md` / `FLOW_RUN_NOTE4.md` / `AUDIT_REPORT.md` / `AUDIT_FIX_RECORD.md` | 流程与数据口径留痕 |
 | `past_papers/README.md` / `past_papers/INDEX.md` | 真题档案来源、校验、缺口与逐场统计 |

@@ -2,13 +2,14 @@
 
 > **性质声明**：以下 6 篇由本仓库为学习目的**原创撰写**，对应 2024–2026 **真实考题**（题面见 `CURRENT_WRITING_TASKS_2024_2026.md`，原卷在 `past_papers/0510/`）。它们**不是** Cambridge 官方范文，也不代表唯一写法；用途是让你对照 `WRITING_MARK_SCHEME.md` 的官方分档，看清「同一道题怎样把 Content 5–6 与 Language 7–9 的要求落到字句上」。
 > **使用方式**：先自己限时写 → 按评分表自评并写证据句 → 再读示范 → 对比自己的「要点覆盖 / 展开 / 衔接 / 词汇句式」→ **合上示范重写一遍自己的版本**。不要背范文；考官要的是回应题目，而不是模板。
-> **覆盖**：informal email ×2（叙事类、问题解决类）、article、review、report、essay 各 1 篇。字数按含标题/称呼/落款统计，均在 120–160 词内。
+> **覆盖**：informal email ×2（叙事类、问题解决类）、article、review、report、essay 各 1 篇。字数按含标题/称呼/落款统计，均在 120–160 词内。每篇标注对应 `CURRENT_WRITING_TASKS_2024_2026.md` 的**难度层 W1–W4** 与**本层目标档**；示范文字本身按高档（Content 5–6 / Language 7–9）写，方便你对照同一层「从目标到高档」还差什么。
 
 ---
 
-## 1. Informal email · 叙事 + 说明
+## 1. Informal email · 叙事 + 说明（W1 ★）
 
-**题源**：2024-may-june `0510/11 Q16`（见 `CURRENT_WRITING_TASKS_2024_2026.md`）
+**题源**：2024-may-june `0510/11 Q16`（W1 ★，见 `CURRENT_WRITING_TASKS_2024_2026.md`）
+**难度层与目标**：**W1 ★ 起步**；本层目标 Content 3–4 / Language 4–6（9–10/15），升级门槛为每 bullet ≥2 句、0 漏点、连续 2 篇 ≥9/15。
 **题面要点**：你决定帮忙做镇上运动会志愿者，写邮件给朋友：① describe the sports event ② say why you decided to help ③ explain what you will be doing。
 
 > Hi Priya,
@@ -46,9 +47,10 @@
 
 ---
 
-## 2. Informal email · 问题解决
+## 2. Informal email · 问题解决（W3 ★★★）
 
-**题源**：2026-march `0510/12 Q16`（India March 场）
+**题源**：2026-march `0510/12 Q16`（India March 场；W3 ★★★）
+**难度层与目标**：**W3 ★★★ 进阶**（双约束冲突：演唱会 vs 家庭庆祝，要给出方案 A/B）；目标 Content 5 / Language 7（12/15）。
 **题面要点**：你赢了下月去演唱会的门票，但家人要你同一天参加家庭庆祝。写邮件给朋友：① describe what you did to win the tickets ② say why you like this singer so much ③ explain what you are going to do about your problem。
 
 > Hi Sam,
@@ -81,9 +83,10 @@
 
 ---
 
-## 3. Article · 观点 + 双面
+## 3. Article · 观点 + 双面（W3 ★★★）
 
-**题源**：2024-may-june `0510/12 Q17`
+**题源**：2024-may-june `0510/12 Q17`（W3 ★★★）
+**难度层与目标**：**W3 ★★★ 进阶**（报纸文章，立场 + 让步 + 具体建议）；目标 Content 5 / Language 7（12/15）。
 **题面要点**：当地报纸征集文章，讨论「你所在城镇是否适合青少年居住」；写出你的观点并给理由。
 
 > **Is Our Town a Good Place for Teenagers?**
@@ -108,9 +111,10 @@
 
 ---
 
-## 4. Review · 评价对象 + 优缺点 + 推荐
+## 4. Review · 评价对象 + 优缺点 + 推荐（W2 ★★）
 
-**题源**：2024-may-june `0510/11 Q17`
+**题源**：2024-may-june `0510/11 Q17`（W2 ★★）
+**难度层与目标**：**W2 ★★ 常规**（review：评价对象 + 具体优缺点 + 推荐）；目标 Content 4–5 / Language 6–7（10–12/15）。
 **题面要点**：你买了一本面向青少年的新杂志，写一篇书评/杂志评，发布在学校网站。
 
 > **Review: The Buzz — A New Magazine for Teenagers**
@@ -134,9 +138,10 @@
 
 ---
 
-## 5. Report · 事实汇报 + 建议
+## 5. Report · 事实汇报 + 建议（W3 ★★★）
 
-**题源**：2024-may-june `0510/13 Q17`
+**题源**：2024-may-june `0510/13 Q17`（W3 ★★★）
+**难度层与目标**：**W3 ★★★ 进阶**（`say what was enjoyable AND suggest how it could be improved` 双任务 + report 版式）；目标 Content 5 / Language 7（12/15）。
 **题面要点**：班级去户外活动中心过周末（帆船、攀岩等），老师让你写报告：**say what was enjoyable about the activity weekend, AND suggest how it could be improved**。
 
 > **Report: Activity Weekend at Greenridge Outdoor Centre**
@@ -164,9 +169,10 @@
 
 ---
 
-## 6. Essay · 争议话题 + 论证
+## 6. Essay · 争议话题 + 论证（W4 ★★★★）
 
-**题源**：2026-may-june `0510/12 Q17`
+**题源**：2026-may-june `0510/12 Q17`（W4 ★★★★）
+**难度层与目标**：**W4 ★★★★ 冲刺**（立场 + 2 理由 + 反方回应 + 结论建议）；目标 Content 5–6 / Language 7–9（13–15/15）。
 **题面要点**：课堂讨论了数学是否应成为所有学生必修的科目；老师让你写 essay 给出观点。
 
 > **Is Maths Really Necessary for Everyone?**
@@ -191,6 +197,8 @@
 ---
 
 ## 7. 怎样把示范变成你的分数（复盘清单）
+
+**六篇示范与难度层对照**：W1 ×1（§1）、W2 ×1（§4）、W3 ×3（§2/§3/§5）、W4 ×1（§6）。题库中同层其他题按 `CURRENT_WRITING_TASKS_2024_2026.md` §0–§1 的层规则抽题：W1 共 3 题、W2 19 题、W3 9 题、W4 3 题。对照示范时先确认自己当前在哪一层，不要越级拿 W4 范文硬套 W1 题。
 
 | 步骤 | 做什么 | 产出 |
 |---|---|---|

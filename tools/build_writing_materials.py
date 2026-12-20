@@ -153,27 +153,115 @@ for s in secs:
 genres = Counter(t["genre"] for t in tasks)
 assert len(tasks) == 34, len(tasks)
 assert genres == {"informal email": 17, "article": 6, "report": 4, "review": 4, "essay": 3}, genres
-metrics = json.loads((ROOT / "tools/note3_metrics.json").read_text())
-cur = {g: 0 for g in ("informal email", "article", "report", "review", "essay")}
+
+# ---------- difficulty ladder W1-W4 (task-level, documented in CURRENT_WRITING_TASKS) ----------
+TASK_LEVEL = {
+    # W1 起步: 3 concrete personal/descriptive bullets, no conflict/evaluation load
+    ("2024-march", "0510/12", "Q16"): "W1",
+    ("2024-may-june", "0510/11", "Q16"): "W1",
+    ("2026-may-june", "0510/12", "Q16"): "W1",
+    # W2 常规: 3 bullets + problem/evaluation/feelings (email); review; descriptive article
+    ("2024-may-june", "0510/12", "Q16"): "W2",
+    ("2024-may-june", "0510/13", "Q16"): "W2",
+    ("2024-oct-nov", "0510/11", "Q16"): "W2",
+    ("2024-oct-nov", "0510/12", "Q16"): "W2",
+    ("2024-oct-nov", "0510/13", "Q16"): "W2",
+    ("2025-march", "0510/12", "Q16"): "W2",
+    ("2025-may-june", "0510/11", "Q16"): "W2",
+    ("2025-may-june", "0510/12", "Q16"): "W2",
+    ("2025-may-june", "0510/13", "Q16"): "W2",
+    ("2025-oct-nov", "0510/11", "Q16"): "W2",
+    ("2025-oct-nov", "0510/12", "Q16"): "W2",
+    ("2025-oct-nov", "0510/13", "Q16"): "W2",
+    ("2026-may-june", "0510/13", "Q16"): "W2",
+    ("2024-may-june", "0510/11", "Q17"): "W2",
+    ("2025-may-june", "0510/12", "Q17"): "W2",
+    ("2025-oct-nov", "0510/11", "Q17"): "W2",
+    ("2025-oct-nov", "0510/12", "Q17"): "W2",
+    ("2024-oct-nov", "0510/11", "Q17"): "W2",
+    ("2026-march", "0510/12", "Q17"): "W2",
+    # W3 进阶: report (AND two-part + recommendation); two-sided/society article; conflict email
+    ("2024-march", "0510/12", "Q17"): "W3",
+    ("2024-may-june", "0510/13", "Q17"): "W3",
+    ("2024-oct-nov", "0510/12", "Q17"): "W3",
+    ("2025-oct-nov", "0510/13", "Q18"): "W3",
+    ("2024-may-june", "0510/12", "Q17"): "W3",
+    ("2025-may-june", "0510/11", "Q17"): "W3",
+    ("2025-may-june", "0510/13", "Q17"): "W3",
+    ("2026-may-june", "0510/13", "Q17"): "W3",
+    ("2026-march", "0510/12", "Q16"): "W3",
+    # W4 冲刺: essay (position + counterargument)
+    ("2024-oct-nov", "0510/13", "Q17"): "W4",
+    ("2025-march", "0510/12", "Q17"): "W4",
+    ("2026-may-june", "0510/12", "Q17"): "W4",
+}
+keys = {(t["session"], t["code"], t["qno"]) for t in tasks}
+assert set(TASK_LEVEL) == keys, (set(TASK_LEVEL) - keys, keys - set(TASK_LEVEL))
+assert Counter(TASK_LEVEL.values()) == {"W1": 3, "W2": 19, "W3": 9, "W4": 3}, Counter(TASK_LEVEL.values())
+for t in tasks:
+    t["level"] = TASK_LEVEL[(t["session"], t["code"], t["qno"])]
+
+LEVEL_META = {
+    "W1": dict(stars="★", name="起步 · 写全三要点",
+               band="Content 3–4 / Language 4–6（目标 9–10/15）",
+               gate="每个 bullet ≥2 句、0 漏点；连续 2 篇 ≥9/15 再进 W2"),
+    "W2": dict(stars="★★", name="常规 · 细节与评价",
+               band="Content 4–5 / Language 6–7（目标 10–12/15）",
+               gate="连续 2 篇 ≥10/15 且 0 漏点 → W3"),
+    "W3": dict(stars="★★★", name="进阶 · 双任务与正式体",
+               band="Content 5 / Language 7（目标 12/15；冲 13–14）",
+               gate="连续 2 篇 ≥12/15 → W4"),
+    "W4": dict(stars="★★★★", name="冲刺 · 论证与反方",
+               band="Content 5–6 / Language 7–9（目标 13–15/15）",
+               gate="1 篇 ≥13/15 后进入混合限时（W2+W4 随机）"),
+}
+lc = Counter(t["level"] for t in tasks)
+level_counts = {k: lc[k] for k in ("W1", "W2", "W3", "W4")}
 
 pt = f"""# Current Writing Tasks 2024–2026 — 现行写作题库（34 题 / 17 卷）
 
-> **来源**：`REAL_AO2_LIST.md` 中 2024-march – 2026-may-june 的 Paper 1 写作条目，逐题带场次 / 卷号 / 题号 / 体裁。
-> **校验**：共 **{len(tasks)} 题**（informal email {genres['informal email']}、article {genres['article']}、report {genres['report']}、review {genres['review']}、essay {genres['essay']}），与 `tools/note3_metrics.json` 的 2024–2026 分布一致（共 17 份卷）。题面为 `REAL_AO2_LIST.md` 所录原文；答题时请以 `past_papers/0510/…/…_qp_*.pdf` 原卷为准（同卷号核对）。
-> **用法**：配合 `WRITING_MARK_SCHEME.md`（官方分档）→ 写 → 自评 → 对照 `MODEL_ANSWERS.md`（原创示范，非官方）→ 重写；计划见 `SELF_STUDY_WORKBOOK.md`。
-> **注意**：2024–2026 每卷固定 1 道 informal email（Q16）＋ 1 道 formal/semi-formal（Q17，个别 Q18）；全部 34 题如下。
+> **来源**：`REAL_AO2_LIST.md` 中 2024-march – 2026-may-june 的 Paper 1 写作条目，逐题带场次 / 卷号 / 题号 / 体裁 / **难度层 W1–W4**。
+> **校验**：共 **{len(tasks)} 题**（informal email {genres['informal email']}、article {genres['article']}、report {genres['report']}、review {genres['review']}、essay {genres['essay']}），与 `tools/note3_metrics.json` 的 2024–2026 分布一致（共 17 份卷）；难度层计数 W1 {level_counts['W1']} / W2 {level_counts['W2']} / W3 {level_counts['W3']} / W4 {level_counts['W4']}。题面为 `REAL_AO2_LIST.md` 所录原文；答题时请以 `past_papers/0510/…/…_qp_*.pdf` 原卷为准。
+> **用法**：按 `WRITING_MARK_SCHEME.md` 官方分档 → 按层抽题（`SELF_STUDY_WORKBOOK.md` §3）→ 限时写 → 自评写证据句 → 对照 `MODEL_ANSWERS.md` → 合上示范重写。
 
-## 1. 题量速查
+## 0. 难度分层（任务级 W1–W4）
 
-| 体裁 | 现行题数（34 题） | 说明 |
-|---|---:|---|
-| informal email | {genres['informal email']} | 每卷 Q16；给朋友/亲戚，informal |
-| article | {genres['article']} | formal/semi-formal；给校刊/报纸/老师，给观点 |
-| report | {genres['report']} | 给老师/校长/管理者：发现/优点/问题 + 建议（常为 `say what… AND suggest…`） |
-| review | {genres['review']} | 评测杂志/博物馆/体育中心/电视节目（通常面向网站或校刊读者） |
-| essay | {genres['essay']} | 给老师：就争议话题给观点（常在 `discuss…` 后要求 `giving your opinions`） |
+> **分层依据（可复核）**：① 要成段的要点数（3 bullets vs `AND` 两侧 vs 需自行造论据）；② 认知负荷（叙事陈述 → 问题解决/评价 → 正式报告/论证 → 抽象争议+反方）；③ 体裁固定成本（email/ review 有惯用骨架；report 要版式+建议；essay 要立场+反驳）。官方评分表**不设难度层**，下表是本仓库为排训练顺序设的**训练分层**，目标分按官方 Table A/B 档位换算。
 
-## 2. 全部题目（按场次）
+| 层 | 星 | 名字 | 什么时候算这一层 | 对应官方档位（目标） | 升级门槛（连续 2 篇） | 题数 |
+|---|:---:|---|---|---|---|---:|
+""" + "\n".join(
+    f"| **{k}** | {v['stars']} | {v['name']} | {desc} | {v['band']} | {v['gate']} | {level_counts[k]} |"
+    for k, v, desc in [
+        ("W1", LEVEL_META["W1"], "熟悉个人话题 3 个具体 bullet；无冲突、无评价；按 bullet 分 3 段即可"),
+        ("W2", LEVEL_META["W2"], "3 bullets 但含 problem / 感受 / 评价 / 建议；review 要优缺点+推荐；article 只写熟悉话题观点；比 W1 多一层“判断与取舍”"),
+        ("W3", LEVEL_META["W3"], "report 要 `AND` 两侧（优点/问题 + 可执行建议）且正式版式；article 写社会/学校议题需让步转折；email 含双约束冲突解决"),
+        ("W4", LEVEL_META["W4"], "essay：抽象争议，必须立场 + 2 支持理由 + 回应反方；不能靠个人轶事撑完"),
+    ]
+) + f"""
+
+**逐层练习量建议**（与 `SELF_STUDY_WORKBOOK.md` 六周计划一致）：W1 先用 3 题把「3 bullet → 3 段、每点 2 句」写成肌肉记忆（约 1 周）；W2 用 19 题中的 6–8 题固定「细节 + 评价 + 推荐/建议」（约 2 周）；W3 用 9 题里的 report×4 + 话题 article×4 练双任务与让步（约 2 周）；W4 用 3 篇 essay 练反方回应（约 1 周穿插混合限时）。
+
+## 1. 题量与难度速查
+
+| 体裁 | 现行题数（34 题） | 分布层（W1 / W2 / W3 / W4） | 说明 |
+|---|---:|---|---|
+""" + "\n".join(
+    f"| {g} | {genres[g]} | " + " / ".join(str(sum(1 for t in tasks if t['genre'] == g and t['level'] == k)) for k in ('W1','W2','W3','W4')) + " | " + note + " |"
+    for g, note in [
+        ("informal email", "每卷 Q16；给朋友/亲戚，informal；W1 纯叙事、W2 含问题/评价、W3 双约束冲突"),
+        ("article", "formal/semi-formal；给校刊/报纸/老师，给观点；W2 熟悉话题、W3 社会/学校议题需两面"),
+        ("report", "给老师/校长/管理者：发现/优点/问题 + 可执行建议（常为 `say what… AND suggest…`）"),
+        ("review", "评测杂志/博物馆/体育中心/电视节目（通常面向网站或校刊读者）：优缺点 + 推荐"),
+        ("essay", "给老师：就争议话题立论 + 反方回应（`giving your opinions`）"),
+    ]
+) + f"""
+
+| 难度层 | 星 | 题数 | 占比 |
+|:---:|:---:|---:|---:|
+""" + "\n".join(f"| **{k}** | {LEVEL_META[k]['stars']} | {level_counts[k]} | {level_counts[k]/len(tasks)*100:.1f}% |" for k in ("W1","W2","W3","W4")) + """
+
+## 2. 全部题目（按场次；题头标 W 层）
 
 """
 order = {"informal email": 0, "article": 1, "report": 2, "review": 3, "essay": 4}
@@ -184,16 +272,18 @@ for sess in sorted(by_sess):
     pts = sorted(by_sess[sess], key=lambda x: (x["code"], int(x["qno"][1:])))
     pt += f"### {sess}\n\n"
     for t in pts:
-        pt += f"**{t['qno']} · {t['code']} · {t['genre']}**\n\n> {t['prompt']}\n\n"
+        m = LEVEL_META[t["level"]]
+        pt += f"**{t['qno']} · {t['code']} · {t['genre']} · {t['level']} {m['stars']}（{m['name']}）**\n\n> {t['prompt']}\n\n"
     pt += "\n"
-pt += """## 3. 使用建议（配合评分表）
+pt += """## 3. 使用规则（与六周计划配套）
 
-1. **先计时写**：15 分钟构思 + 25 分钟成文（120–160 词；考试两题合计 1 小时读写，写作建议共留 35–40 分钟）。
-2. **按题面逐条编号**：把每个 bullet 或 `AND` 两侧标 1/2/3，写完在文中划出对应句；缺一项 => Content 进不了 5–6。
-3. **自评不改原文**：先按 `WRITING_MARK_SCHEME.md` §5 打分并写证据句，再改写。
-4. **同体裁轮换**：每周至少 email 2 题 + 正式体裁 2 题；正式体裁按 article/report/review/essay 轮换（现行占比 article 6 > report/review 各 4 > essay 3）。
+1. **先按层抽题，不按套卷抽**：W1 写满 3 篇且每篇 0 漏点再进 W2；同一层连续 2 篇达到「升级门槛」才升层（门槛见 §0）。
+2. **限时**：W1/W2 每题 28 分钟（3 分钟列 bullet 提纲 + 20 分钟写 + 5 分钟自查）；W3/W4 每题 32 分钟；冲刺期两题连写 40 分钟。
+3. **自评只按官方档位**：Content 看「bullet 全覆盖 + 每点 ≥2 句 + 体裁语域」；Language 看「range + accuracy + organisation」，逐项写证据句（`WRITING_MARK_SCHEME.md` §5）。
+4. **重写规则**：凡 Content < 5，先在原文划出漏掉/单薄的 bullet，再合上示范重写该段；凡 Language 未到 7，列 2 个可替换复杂句 + 2 个衔接词重写；不整篇照抄示范。
+5. **混合限时**：进入 W4 后，每周至少 1 次「1 篇 W2 email + 1 篇 W3/W4 正式体裁」40 分钟连写，模拟真实卷面体力分配。
 """
 (ROOT / "CURRENT_WRITING_TASKS_2024_2026.md").write_text(pt)
 
 print("mark scheme ms files:", n_ms, "unique hash:", unique)
-print("tasks:", len(tasks), genres)
+print("tasks:", len(tasks), genres, "levels:", dict(lc))
